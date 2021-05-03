@@ -6,13 +6,13 @@ The robots are assigned in a coordinated way to collect the different boxes from
 
 ## Nodes with single direction of circulation
 
-The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information from the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which they belong and are connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed.
+The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information from the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which they belong and are connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about this four variables in the scripts sections below of this page.
 
 In addition, these 4 variables can be changed quickly in case you want to modify the design of the warehouse. You can also add new nodes without having to indicate which are the edges, making the mapping really scalable.
 
 ## Autonomous robots
 
-Each robot is implemented to be able to function independently even if the army did not exist. All robots have scripts for calculating optimal routes between the different nodes, as well as systems to avoid collisions with other robots that cross.
+Each robot is implemented to be able to work independently and alone if the swarm did not exist. What the swarm script really does is, once it has determined the robots that it should assign to the different tasks and locations, it calls the robot script's own functions (more information about this in the scripts sections below). All robots have scripts for calculating optimal routes between the different nodes, as well as systems to avoid collisions with other robots.
 
 ***
 
@@ -22,7 +22,7 @@ Each robot is implemented to be able to function independently even if the army 
 
 It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path. Before going to each node, the robot detects its rotation respect to its target, to rotate appropriately and to go forward the target.
 
-Variable containerCapacity is the total number of boxes that a robot can store in its container and variable containerFilled is the number of boxes that are in the robot container.
+Variable _containerCapacity_ is the total number of boxes that a robot can store in its container and variable _containerFilled_ is the number of boxes that are in the robot container.
 
 Each robot contains a state that allows the other scripts to know whether or not they can assign tasks to each robot:
 
@@ -31,7 +31,7 @@ Each robot contains a state that allows the other scripts to know whether or not
 * PickingUp
 * OnWayToDrop
 
-It has attached a Robot_rightSensor.cs type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right, waiting for them to pass and avoiding collisions.
+It has attached a _Robot_rightSensor.cs_ type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right, waiting for them to pass and avoiding collisions.
 
 ## Warehouse.cs
 
@@ -39,7 +39,7 @@ It have two lists: One of all the robots that are in the scene, and the other co
 
 ## Warehouse_orders.cs
 
-It is in charge of assigning tasks to each robot, such as which orders to pick up and on which specific shelves, in an efficient and coordinated way with all the other robots. That assignation is made over all robots that have the status of Available. To know which orders should be assigned, it checks the list of objects of type _Warehouse_shelf.cs_.
+It is in charge of assigning tasks to each robot, such as which orders to pick up and on which specific shelves, in an efficient and coordinated way with all the other robots. That assignation is made over all robots that have the status of Available. To know which orders should be assigned, it checks the list of objects of type _Warehouse_shelf.cs_. When this script decides which are the optimal robots to carry out a task, it calls the functions of the _Robot.cs_ script so that each robot is in charge of carrying out the tasks assigned to it and to change its own status back to Available when it completed them, so that the _Warehouse_orders.cs_ script can assign the robot another task.
 
 ## Warehouse_shelf.cs
 
