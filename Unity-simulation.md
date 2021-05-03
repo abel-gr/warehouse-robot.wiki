@@ -1,1 +1,40 @@
-TODO
+# Robot.cs
+
+It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path. Before going to each node, the robot detects its rotation respect to its target, to rotate appropriately and to go forward the target.
+
+Variable containerCapacity is the total number of boxes that a robot can store in its container and variable containerFilled is the number of boxes that are in the robot container.
+
+Each robot contains a state that allows the other scripts to know whether or not they can assign tasks to each robot:
+
+* Available
+* OnWayToPick
+* PickingUp
+* OnWayToDrop
+
+It has attached a Robot_rightSensor.cs type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right, waiting for them to pass and avoiding collisions.
+
+# Warehouse.cs
+
+It have two lists: One of all the robots that are in the scene, and the other containing all the nodes in the scene. This scripts is responsible for initializing all nodes and robots, as well as ensuring that all robots are ready after going to their nearest node to start collecting orders for the first time. With the method _setRobotRoute_ this script can assign routes to the robots, from any node to any other, or specifying that it wants the route to start from the closest node where the robot is.
+
+# Warehouse_orders.cs
+
+It is in charge of assigning tasks to each robot, such as which orders to pick up and on which specific shelves, in an efficient and coordinated way with all the other robots. That assignation is made over all robots that have the status of Available. To know which orders should be assigned, it checks the list of objects of type _Warehouse_shelf.cs_.
+
+# Warehouse_shelf.cs
+
+It has variables with information about the products that the shelf contains, as well as its maximum and current quantity. It is capable of generating new orders that will be processed by the _Warehouse_orders.cs_ script.
+
+# Warehouse_node.cs
+
+The variable _Edge1_ contains an integer that represents a set of nodes that are connected along the Z axis. The same goes for the variable _Edge2_ for the X axis. This means that if two nodes have the same value in their variable _Edge1_, there is an edge between them that connects them along the Z axis. Doing this, the generation of edges in the warehouse is fully automated.
+
+To avoid head-on collisions between the robots, one-way rails have been implemented in the warehouse. For this, each node has a unique direction in each axis (X and Z). They are represented in the variables _directionX_ and _directionZ_. When one of these two variables is _true_, it means that if the robot is in that node, it will be able to move towards a value of X (or Z depending of the variable) that is greater than the one it is, that is, in a positive direction. If it is false, it can only move in the negative direction. In this way, lane generation is also automated and works perfectly. In addition the nodes can be changed quickly, modifying the directions, for example.
+
+# OptimalRoute.cs
+
+It has a recursive backtracking algorithm to calculate the optimal path between two warehouse nodes. It has various conditions to prune branches so it runs fast.
+
+# Robot_rightSensor.cs
+
+Using box colliders established as triggers, it simulates a sensor capable of detecting objects in front of and to the right of the robot.
