@@ -12,8 +12,9 @@ In addition, these 4 variables can be changed quickly in case you want to modify
 
 ## Autonomous robots
 
+Each robot is implemented to be able to function independently even if the army did not exist. All robots have scripts for calculating optimal routes between the different nodes, as well as systems to avoid collisions with other robots that cross.
 
-
+***
 
 # Scripts information
 
