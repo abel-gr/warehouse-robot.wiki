@@ -1,3 +1,18 @@
+# Simulation features
+
+## Coordinated robot swarm
+
+The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect.
+
+## Nodes with single direction of circulation
+
+The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information from the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which they belong and are connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed.
+
+## Autonomous robots
+
+
+
+
 # Scripts information
 
 ## Robot.cs
