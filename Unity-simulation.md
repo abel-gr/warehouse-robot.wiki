@@ -14,6 +14,10 @@ In addition, these 4 variables can be changed quickly in case you want to modify
 
 Each robot is implemented to be able to work independently and alone if the swarm did not exist. What the swarm script really does is, once it has determined the robots that it should assign to the different tasks and locations, it calls the robot script's own functions (more information about this in the scripts sections below). All robots have scripts for calculating optimal routes between the different nodes, as well as systems to avoid collisions with other robots.
 
+## Scalable robot arm script
+
+A fully scalable robotic arm control script has been designed so that it can be easily added all the desired joints and axes by quickly editing the gameobject settings.
+
 ***
 
 # Scripts information
