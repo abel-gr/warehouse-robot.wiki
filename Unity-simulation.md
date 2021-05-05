@@ -44,7 +44,7 @@ It has two lists: One of all the robots that are in the scene, and the other con
 
 ## Warehouse_orders.cs
 
-It is in charge of assigning tasks to each robot, such as which orders to pick up and on which specific shelves, in an efficient and coordinated way with all the other robots. That assignation is made over all robots that have the status of Available. To know which orders should be assigned, it checks the list of objects of type _Warehouse_shelf.cs_. When this script decides which are the optimal robots to carry out a task, it calls the functions of the _Robot.cs_ script so that each robot is in charge of carrying out the tasks assigned to it and to change its own status back to Available when it completed them, so that the _Warehouse_orders.cs_ script can assign the robot another task.
+It is in charge of assigning tasks to each robot, such as which orders to pick up and on which specific shelves, in an efficient and coordinated way with all the other robots. That assignment is made over all robots that have the status of Available. To know which orders should be assigned, it checks the list of objects of type _Warehouse_shelf.cs_. When this script decides which are the optimal robots to carry out a task, it calls the functions of the _Robot.cs_ script so that each robot is in charge of carrying out the tasks assigned to it and to change its own status back to Available when it completed them, so that the _Warehouse_orders.cs_ script can assign the robot another task.
 
 ## Warehouse_shelf.cs
 
