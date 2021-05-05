@@ -24,7 +24,7 @@ A fully scalable robotic arm control script has been designed so that it can be 
 
 ## Robot.cs
 
-It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path. Before going to each node, the robot detects its rotation respect to its target, to rotate appropriately and to go forward the target.
+Contains all the procedures that controls the basic behavior of the robot. With only this script the robot is able to work by itself with basic actions. It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path. Before going to each node, the robot detects its rotation respect to its target, to rotate appropriately and to go forward the target.
 
 Variable _containerCapacity_ is the total number of boxes that a robot can store in its container and variable _containerFilled_ is the number of boxes that are in the robot container.
 
