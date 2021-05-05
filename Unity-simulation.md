@@ -26,10 +26,11 @@ Variable _containerCapacity_ is the total number of boxes that a robot can store
 
 Each robot contains a state that allows the other scripts to know whether or not they can assign tasks to each robot:
 
-* Available
-* OnWayToPick
-* PickingUp
-* OnWayToDrop
+* Available: The robot is not performing any task and can be assigned to one.
+* OnWayToPick: The robot has been assigned an order to pick up and is on its way to the shelf location.
+* PickingUp: The robot has reached the shelf where the order to be picked up is located and is moving the robotic arm to pick it up.
+* OnWayToDrop: The robot has received the order to deliver the orders that it has picked up so far and that are stored in its basket.
+* NotReady: The robot has not yet reached its closest node and is not yet ready to receive any tasks.
 
 It has attached a _Robot_rightSensor.cs_ type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right, waiting for them to pass and avoiding collisions.
 
