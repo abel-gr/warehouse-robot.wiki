@@ -48,7 +48,7 @@ It is in charge of assigning tasks to each robot, such as which orders to pick u
 
 ## Warehouse_shelf.cs
 
-It has variables with information about the products that the shelf contains, as well as its maximum and current quantity. It is capable of generating new orders that will be processed by the _Warehouse_orders.cs_ script.
+It has variables with information about the products that the shelf contains, as well as its maximum and current quantity. It is capable of generating new orders that will be processed by the _Warehouse_orders.cs_ script. Contains a list with references to Warehouse_box.cs type objects that are the boxes located on that shelf.
 
 ## Warehouse_node.cs
 
@@ -67,3 +67,15 @@ Using box colliders established as triggers, it simulates a sensor capable of de
 ## NodesRow.cs
 
 It contains a _RowID_ variable that is checked by the _Warehouse_node.cs_ objects that are in that row to generate its Edge2 variable. This is made to automatize the edge generation.
+
+## Robot_arm.cs
+
+It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics.
+
+## Robot_actuator.cs
+
+Simulates the behavior of a pneumatic actuator by using triggers and box colliders, allowing the robot to pick up and drop boxes.
+
+## Warehouse_box.cs
+
+It is a simple script that allows to control the effects of gravity and position of the boxes when they are picked up by the pneumatic actuator.
