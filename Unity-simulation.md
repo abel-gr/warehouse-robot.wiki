@@ -40,7 +40,7 @@ It has attached a _Robot_rightSensor.cs_ type script that indicates when the sen
 
 ## Warehouse.cs
 
-It have two lists: One of all the robots that are in the scene, and the other containing all the nodes in the scene. This scripts is responsible for initializing all nodes and robots, as well as ensuring that all robots are ready after going to their nearest node to start collecting orders for the first time. With the method _setRobotRoute_ this script can assign routes to the robots, from any node to any other, or specifying that it wants the route to start from the closest node where the robot is.
+It has two lists: One of all the robots that are in the scene, and the other containing all the nodes in the scene. This script is responsible for initializing all nodes and robots, as well as ensuring that all robots are ready after going to their nearest node to start collecting orders for the first time. With the method _setRobotRoute_ this script can assign routes to the robots, from any node to any other, or specifying that it wants the route to start from the closest node where the robot is.
 
 ## Warehouse_orders.cs
 
