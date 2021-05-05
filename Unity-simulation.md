@@ -16,7 +16,7 @@ Each robot is implemented to be able to work independently and alone if the swar
 
 ## Scalable robot arm script
 
-A fully scalable robotic arm control script has been designed so that it can be easily added all the desired joints and axes by quickly editing the gameobject settings.
+A fully scalable robotic arm control script has been designed so that it can be easily added all the desired joints and axes by quickly editing the gameobject settings. A simulation of pneumatic actuator has been incorporated that is capable of picking up boxes and storing them into the robot basket.
 
 ***
 
