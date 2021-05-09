@@ -79,3 +79,7 @@ Simulates the behavior of a pneumatic actuator by using triggers and box collide
 ## Warehouse_box.cs
 
 It is a simple script that allows to control the effects of gravity and position of the boxes when they are picked up by the pneumatic actuator.
+
+## Robot_wheels.cs
+
+It simulates the movement of the servo-motors and the wheels of each robot to which the script is associated. The speed of the wheels is passed as a parameter from the robot. In case of being stationary, this script also stops the servos and wheels.
