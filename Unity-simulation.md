@@ -38,6 +38,8 @@ Each robot contains a state that allows the other scripts to know whether or not
 
 It has attached a _Robot_rightSensor.cs_ type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right, waiting for them to pass and avoiding collisions.
 
+![Robot.cs](../../raw/main/Simulation/Unity/screenshots/robot%20script.png)
+
 ## Warehouse.cs
 
 It has two lists: One of all the robots that are in the scene, and the other containing all the nodes in the scene. This script is responsible for initializing all nodes and robots, as well as ensuring that all robots are ready after going to their nearest node to start collecting orders for the first time. With the method _setRobotRoute_ this script can assign routes to the robots, from any node to any other, or specifying that it wants the route to start from the closest node where the robot is.
@@ -60,6 +62,8 @@ To avoid head-on collisions between the robots, one-way rails have been implemen
 
 It has a recursive backtracking algorithm to calculate the optimal path between two warehouse nodes. It has various conditions to prune branches so it runs fast.
 
+![OptimalRoute.cs](../../raw/main/Simulation/Unity/screenshots/optimal%20route%20script.png)
+
 ## Robot_rightSensor.cs
 
 Using box colliders established as triggers, it simulates a sensor capable of detecting objects in front of and to the right of the robot.
@@ -71,6 +75,8 @@ It contains a _RowID_ variable that is checked by the _Warehouse_node.cs_ object
 ## Robot_arm.cs
 
 It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics.
+
+![Robot_arm.cs](../../raw/main/Simulation/Unity/screenshots/robot%20arm%20script.png)
 
 ## Robot_actuator.cs
 
