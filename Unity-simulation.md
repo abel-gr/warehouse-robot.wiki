@@ -38,8 +38,6 @@ Each robot contains a state that allows the other scripts to know whether or not
 
 It has attached a _Robot_rightSensor.cs_ type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right, waiting for them to pass and avoiding collisions.
 
-![](https://raw.githubusercontent.com/abel-gr/warehouse-robot/main/Simulation/Unity/screenshots/robot%20script.png)
-
 ## Warehouse.cs
 
 It has two lists: One of all the robots that are in the scene, and the other containing all the nodes in the scene. This script is responsible for initializing all nodes and robots, as well as ensuring that all robots are ready after going to their nearest node to start collecting orders for the first time. With the method _setRobotRoute_ this script can assign routes to the robots, from any node to any other, or specifying that it wants the route to start from the closest node where the robot is.
