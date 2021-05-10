@@ -74,7 +74,7 @@ It contains a _RowID_ variable that is checked by the _Warehouse_node.cs_ object
 
 ## Robot_arm.cs
 
-It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics.
+It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics. The arm script is designed in such a way that all the new joints that you want can be added from the Unity Inspector's gameobject settings, setting its axis of rotation and its minimum and maximum angles.
 
 ![Robot_arm.cs](../../raw/main/Simulation/Unity/screenshots/robot%20arm%20script.png)
 
