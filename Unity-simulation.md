@@ -78,6 +78,14 @@ It is a highly scalable script that contains information about each of the robot
 
 ![Robot_arm.cs](../../raw/main/Simulation/Unity/screenshots/robot%20arm%20script.png)
 
+## Warehouse_training.cs
+
+When the training mode is enabled, after a certain number of orders processed by the robots, this script automatically modifies the weights of the formula used to determine which robot is the most suitable for picking an order. It repeats the process numerous times and saves the optimal values that minimize the total order processing time.
+
+## CameraControl.cs
+
+It allows the person that is viewing the simulation to move comfortably around the scene, rotating the camera with the mouse and moving around the warehouse with keyboard.
+
 ## Robot_actuator.cs
 
 Simulates the behavior of a pneumatic actuator by using triggers and box colliders, allowing the robot to pick up and drop boxes.
