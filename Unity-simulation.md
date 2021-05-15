@@ -2,7 +2,7 @@
 
 ## Coordinated robot swarm
 
-The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect.
+The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect. A formula numerically determines which robot is the most suitable among those available to be assigned to pick up a box. In addition, it has been implemented a script that can be activated to carry out an automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots.
 
 ## Nodes with single direction of circulation
 
