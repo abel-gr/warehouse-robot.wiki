@@ -34,11 +34,17 @@ Each robot contains a state that allows the other scripts to know whether or not
 * OnWayToPick: The robot has been assigned an order to pick up and is on its way to the shelf location.
 * PickingUp: The robot has reached the shelf where the order to be picked up is located and is moving the robotic arm to pick it up.
 * OnWayToDrop: The robot has received the order to deliver the orders that it has picked up so far and that are stored in its basket.
+* PrepareUnloading: The robot has reached the order unloading area and is rotating until the necessary rotation to be able to unload the boxes correctly.
+* RampGoingDown: The robot ramp is lowering so that the boxes on it can be unloaded into their cargo container.
+* Unloading: The robot is busy unloading its boxes.
+* RampGoingUp: The ramp is going up again after the boxes are unloaded.
 * NotReady: The robot has not yet reached its closest node and is not yet ready to receive any tasks.
 
 It has attached a _Robot_rightSensor.cs_ type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right and also stopping when having robots in front, waiting for them to go and avoiding collisions.
 
 In case the robot needs to travel along a route between nodes but is not in a node yet, it automatically detects it and goes to its closest node, to then start the route correctly.
+
+When the robot reaches its maximum box capacity, if it is in the _Available_ state, it automatically changes its own state to _OnWayToDrop_ so that the swarm does not assign it any more tasks, and it goes to the order unloading area. Once it arrives, it changes the status to _PrepareUnloading_, which means that it is rotating until it reaches the rotation with which it can unload the boxes correctly. Once rotated, its status becomes _RampGoingDown_ while going down the ramp. Once unloaded the orders, the status is _Unloading_ while waiting for the boxes to be lowered onto a conveyor belt that places them in a large container for processing. Then its status changes to _RampGoingUp_ while the ramp goes up again. Once the ramp is fully up, it changes its status back to _Available_ so that it can be assigned another task.
 
 ![Robot.cs](../../raw/main/Simulation/Unity/screenshots/robot%20script.png)
 
