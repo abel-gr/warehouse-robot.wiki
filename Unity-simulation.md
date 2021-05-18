@@ -96,7 +96,16 @@ When the training mode is enabled, after a certain number of orders processed by
 
 ## CameraControl.cs
 
-It allows the person that is viewing the simulation to move comfortably around the scene, rotating the camera with the mouse and moving around the warehouse with keyboard.
+It allows the person that is viewing the simulation to move comfortably around the scene, rotating the camera with the mouse and moving around the warehouse with the following controls:
+
+* W: Move forward.
+* A: Move to the left.
+* D: Move to the right.
+* S: Move backwards.
+* Space: Move up.
+* LShift: Move down.
+* Escape: Show mouse.
+* Mouse: Rotation
 
 ## Robot_actuator.cs
 
