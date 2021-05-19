@@ -64,7 +64,7 @@ To know which orders need to be assigned, it checks the pending orders variable 
 
 It has variables with information about the products that the shelf contains, as well as its maximum and current quantity. It is capable of generating new orders that will be processed by the _Warehouse_orders.cs_ script. Contains a list with references to Warehouse_box.cs type objects that are the boxes located on that shelf.
 
-If you want to add more orders externally, it is as simple as modifying the _products_to_pick_ variable. The _Warehouse_Orders.cs_ script will detect the change in that variable and it will be in charge of controlling the swarm of robots, assigning the task to the optimal robot automatically without the need to change anything, making the ordering system very adaptable to other technologies.
+If you want to add orders from a database or a external system, it is as simple as modifying only the _products_to_pick_ variable of the shelves that you want to have pending orders. It is not necessary to modify anything else, since the _Warehouse_Orders.cs_ script will detect the change in that variable in the _Warehouse_shelf.cs_ scripts and it will be in charge of controlling the swarm of robots, assigning the task to the optimal robot automatically without the need to change anything, making the ordering system very adaptable to other technologies.
 
 ## Warehouse_node.cs
 
