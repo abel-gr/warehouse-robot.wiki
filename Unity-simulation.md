@@ -70,7 +70,11 @@ If you want to add orders from a database or a external system, it is as simple 
 
 The variable _Edge1_ contains an integer that represents a set of nodes that are connected along the Z axis. The same goes for the variable _Edge2_ for the X axis. This means that if two nodes have the same value in their variable _Edge1_, there is an edge between them that connects them along the Z axis. Doing this, the generation of edges in the warehouse is fully automated.
 
-To avoid head-on collisions between the robots, one-way rails have been implemented in the warehouse. For this, each node has a unique direction in each axis (X and Z). They are represented in the variables _directionX_ and _directionZ_. When one of these two variables is _true_, it means that if the robot is in that node, it will be able to move towards a value of X (or Z depending on the variable) that is greater than the one it is, that is, in a positive direction. If it is false, it can only move in the negative direction. In this way, lane generation is also automated and works perfectly. In addition the nodes can be changed quickly, modifying the directions, for example.
+To avoid head-on collisions between the robots, one-way rails have been implemented in the warehouse. For this, each node has a unique direction in each axis (X and Z). They are represented in the variables _directionX_ and _directionZ_. When one of these two variables is _true_, it means that if the robot is in that node, it will be able to move towards a value of X (or Z depending on the variable) that is greater than the one it is, that is, in a positive direction. If it is false, it can only move in the negative direction. In this way, lane generation is also automated and works perfectly. 
+
+Furthermore, node variables, their directions, and their edge connections can be quickly changed from the Unity inspector. We have done it this way to allow the warehouse structure to be modified really quickly, as well as to be able to add more nodes and shelves, and the robots will be able to circulate through them without problem and with the desired circulation restrictions without the need to modify any single line of code.
+
+![Warehouse_node.cs](../../raw/main/Simulation/Unity/screenshots/warehouse%20node%20script.png)
 
 ## OptimalRoute.cs
 
