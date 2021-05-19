@@ -1,6 +1,8 @@
 # Warehouse Robot
 
-## Table of Contents
+## Table of contents of the summaries
+
+**This is the table of contents of the summaries of the different sections, but you can find much more information about all the sections on each of the different repository wiki pages.**
 
 * [Abstract](#Abstract)
 * [Unity Simulation](#Unity-Simulation)
