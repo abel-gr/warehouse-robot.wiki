@@ -3,11 +3,11 @@
 ## Table of Contents
 
 * [Abstract](#Abstract)
-* Unity Simulation
-* Coppelia Simulation
-* Computer Vision System
-* Website and speech to text to create new orders
-* Hardware and 3D design
+* [Unity Simulation](#Unity-Simulation)
+* [Coppelia Simulation](#Coppelia-Simulation)
+* [Computer Vision System](#Computer-Vision-System)
+* [Website and speech to text to create new orders](#Website-and-speech-to-text-to-create-new-orders)
+* [Hardware and 3D design](#Hardware-and-3D-design)
 
 ## Abstract
 
