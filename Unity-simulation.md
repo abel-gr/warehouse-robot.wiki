@@ -1,3 +1,32 @@
+This page describes the functionalities implemented in the Unity autonomous robot swarm simulation and a description of each of the implemented scripts.
+
+![UnitySimulation1](../../raw/main/Simulation/Unity/screenshots/UnitySimulation1.png)
+
+![UnitySimulation2](../../raw/main/Simulation/Unity/screenshots/UnitySimulation2.png)
+
+# Table of contents
+
+* [Simulation features](#Simulation-features)
+> * [Coordinated robot swarm](#Coordinated-robot-swarm)
+> * [Nodes with single direction of circulation](#Nodes-with-single-direction-of-circulation)
+> * [Autonomous robots](#Autonomous-robots)
+> * [Scalable robot arm script](#Scalable-robot-arm-script)
+* [Scripts information](#Scripts-information)
+> * [Robot.cs](#Robot.cs)
+> * [Warehouse.cs](#Warehouse.cs)
+> * [Warehouse_orders.cs](#Warehouse_orders.cs)
+> * [Warehouse_shelf.cs](#Warehouse_shelf.cs)
+> * [Warehouse_node.cs](#Warehouse_node.cs)
+> * [OptimalRoute.cs](#OptimalRoute.cs)
+> * [Robot_rightSensor.cs](#Robot_rightSensor.cs)
+> * [NodesRow.cs](#NodesRow.cs)
+> * [Robot_arm.cs](#Robot_arm.cs)
+> * [Warehouse_training.cs](#Warehouse_training.cs)
+> * [CameraControl.cs](#CameraControl.cs)
+> * [Robot_actuator.cs](#Robot_actuator.cs)
+> * [Warehouse_box.cs](#Warehouse_box.cs)
+> * [Robot_wheels.cs](#Robot_wheels.cs)
+
 # Simulation features
 
 ## Coordinated robot swarm
