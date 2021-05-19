@@ -64,6 +64,8 @@ To know which orders need to be assigned, it checks the pending orders variable 
 
 It has variables with information about the products that the shelf contains, as well as its maximum and current quantity. It is capable of generating new orders that will be processed by the _Warehouse_orders.cs_ script. Contains a list with references to Warehouse_box.cs type objects that are the boxes located on that shelf.
 
+If you want to add more orders externally, it is as simple as modifying the _products_to_pick_ variable. The _Warehouse_Orders.cs_ script will detect the change in that variable and it will be in charge of controlling the swarm of robots, assigning the task to the optimal robot automatically without the need to change anything, making the ordering system very adaptable to other technologies.
+
 ## Warehouse_node.cs
 
 The variable _Edge1_ contains an integer that represents a set of nodes that are connected along the Z axis. The same goes for the variable _Edge2_ for the X axis. This means that if two nodes have the same value in their variable _Edge1_, there is an edge between them that connects them along the Z axis. Doing this, the generation of edges in the warehouse is fully automated.
