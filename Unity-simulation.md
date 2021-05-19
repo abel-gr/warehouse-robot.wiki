@@ -31,7 +31,7 @@ This page describes the functionalities implemented in the Unity autonomous robo
 
 ## Coordinated robot swarm
 
-The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect. A formula numerically determines which robot is the most suitable among those available to be assigned to pick up a box. In addition, it has been implemented a script that can be activated to carry out an automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots.
+The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect. A formula numerically determines which robot is the most suitable among those available to be assigned to pick up a box. In addition, a script has been implemented that can be activated to carry out an automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots.
 
 ## Nodes with single direction of circulation
 
@@ -45,7 +45,7 @@ Each robot is implemented to be able to work independently and alone if the swar
 
 ## Scalable robot arm script
 
-A fully scalable robotic arm control script has been designed so that it can be easily added all the desired joints and axes by quickly editing the gameobject settings. A simulation of pneumatic actuator has been incorporated that is capable of picking up boxes and storing them into the robot basket.
+A fully scalable robotic arm control script has been designed so all the desired joints and axes can be easily added by quickly editing the gameobject settings from the Unity inspector. A simulation of a pneumatic actuator has been incorporated that is capable of picking up boxes and storing them into the robot basket.
 
 ***
 
