@@ -28,7 +28,13 @@ TODO
 
 ## Website and speech to text to create new orders
 
-TODO
+The warehouse website allows operators to create orders manually with buttons and text dialogues, as well as with their own voice. The web is stored on Firebase Hosting.
+
+![Website](../raw/main/website/screenshots/web_general.png)
+
+The following diagram summarizes the modules of the warehouse website in a graphical way:
+
+![Scheme](../raw/main/website/screenshots/cloud%20scheme.png)
 
 ## Hardware and 3D design
 
