@@ -2,6 +2,8 @@
 
 The warehouse website allows operators to create orders manually with buttons and text dialogues, as well as with their own voice. The web is stored on Firebase Hosting.
 
+![Website](../raw/main/website/screenshots/web_general.png)
+
 The following diagram summarizes the modules of the warehouse website in a graphical way:
 
 ![Scheme](../raw/main/website/screenshots/cloud%20scheme.png)
@@ -28,16 +30,20 @@ Orders are stored in the Firebase Realtime Database so that they can be consulte
 
 The following image shows the map of the warehouse, where each box is a shelf. The number to the left of each shelf represents the number of orders left uncollected by the robots on that shelf, and the number to the right of the dash is the total stock.
 
-TODO: Insertar imagen del mapa de la web
+![Map](../raw/main/website/screenshots/map.png)
+
+And here we can see a legend with the meaning of each color on the warehouse shelves:
+
+![Legend](../raw/main/website/screenshots/legend.png)
 
 ## Creating manual orders for robots
 
 Through a dialog with text inputs, as shown in the image below, the operator can also create orders manually.
 
-TODO: añadir imagenes de crear pedidos manuales
+![Legend](../raw/main/website/screenshots/manualOrder.png)
 
 ## Pending order list
 
 There is also a convenient drop-down view with the different pending orders divided into each of the sections.
 
-TODO: añadir imagenes de la lista desplegable de pedidos pendientes
+![Legend](../raw/main/website/screenshots/list.png)
