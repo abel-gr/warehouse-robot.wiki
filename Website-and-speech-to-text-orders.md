@@ -4,7 +4,7 @@ The warehouse website allows operators to create orders manually with buttons an
 
 The following diagram summarizes the modules of the warehouse website in a graphical way:
 
-![Scheme](../../raw/main/website/screenshots/cloud%20scheme.png)
+![Scheme](../raw/main/website/screenshots/cloud%20scheme.png)
 
 ## Create voice commands with the speech-to-text API
 
