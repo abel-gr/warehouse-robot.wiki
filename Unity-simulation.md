@@ -1,8 +1,8 @@
 This page describes the functionalities implemented in the Unity autonomous robot swarm simulation and a description of each of the implemented scripts.
 
-![UnitySimulation1](../../raw/main/Simulation/Unity/screenshots/UnitySimulation1.png)
+![UnitySimulation1](../raw/main/Simulation/Unity/screenshots/UnitySimulation1.png)
 
-![UnitySimulation2](../../raw/main/Simulation/Unity/screenshots/UnitySimulation2.png)
+![UnitySimulation2](../raw/main/Simulation/Unity/screenshots/UnitySimulation2.png)
 
 # Table of contents
 
@@ -75,7 +75,7 @@ In case the robot needs to travel along a route between nodes but is not in a no
 
 When the robot reaches its maximum box capacity, if it is in the _Available_ state, it automatically changes its own state to _OnWayToDrop_ so that the swarm does not assign it any more tasks, and it goes to the order unloading area. Once it arrives, it changes the status to _PrepareUnloading_, which means that it is rotating until it reaches the rotation with which it can unload the boxes correctly. Once rotated, it's status becomes _RampGoingDown_ while going down the ramp. Once unloaded the orders, the status is _Unloading_ while waiting for the boxes to be lowered onto a conveyor belt that places them in a large container for processing. Then its status changes to _RampGoingUp_ while the ramp goes up again. Once the ramp is fully up, it changes its status back to _Available_ so that it can be assigned another task.
 
-![Robot.cs](../../raw/main/Simulation/Unity/screenshots/robot%20script.png)
+![Robot.cs](../raw/main/Simulation/Unity/screenshots/robot%20script.png)
 
 ## Warehouse.cs
 
@@ -103,13 +103,13 @@ To avoid head-on collisions between the robots, one-way rails have been implemen
 
 Furthermore, node variables, their directions, and their edge connections can be quickly changed from the Unity inspector. We have done it this way to allow the warehouse structure to be modified really quickly, as well as to be able to add more nodes and shelves, and the robots will be able to circulate through them without problem and with the desired circulation restrictions without the need to modify any single line of code.
 
-![Warehouse_node.cs](../../raw/main/Simulation/Unity/screenshots/warehouse%20node%20script.png)
+![Warehouse_node.cs](../raw/main/Simulation/Unity/screenshots/warehouse%20node%20script.png)
 
 ## OptimalRoute.cs
 
 It has a recursive backtracking algorithm to calculate the optimal path between two warehouse nodes. It has various conditions to prune branches so it runs fast.
 
-![OptimalRoute.cs](../../raw/main/Simulation/Unity/screenshots/optimal%20route%20script.png)
+![OptimalRoute.cs](../raw/main/Simulation/Unity/screenshots/optimal%20route%20script.png)
 
 ## Robot_rightSensor.cs
 
@@ -123,7 +123,7 @@ It contains a _RowID_ variable that is checked by the _Warehouse_node.cs_ object
 
 It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics. The arm script is designed in such a way that you can add all the new joints that you want from the Unity Inspector's gameobject settings. You can also easily configure its axis of rotation and its minimum and maximum allowed angles.
 
-![Robot_arm.cs](../../raw/main/Simulation/Unity/screenshots/robot%20arm%20script.png)
+![Robot_arm.cs](../raw/main/Simulation/Unity/screenshots/robot%20arm%20script.png)
 
 ## Warehouse_training.cs
 
