@@ -8,6 +8,8 @@ Since we have the image in which each letter or number has a region with a uniqu
 
 ![Segmentation](../raw/main/Simulation/Coppelia/screenshots/OCR_segmentation1.png)
 
+Now each cropped image is passed to a multi-layer perceptron that we have trained ourselves (and serialized, so that the training process only needs to be done once). We get the class it belongs to, and each class belongs to a letter or number. We put together all the outputs in a single string taking into account the average distances between the letters, horizontal and vertical, in order to automatically obtain the blank spaces and line breaks for all the input images to show the text as it was seen in the image, but in string format.
+
 ## Inverse kinematics
 
 TODO
