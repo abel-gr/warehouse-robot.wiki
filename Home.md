@@ -1,5 +1,5 @@
 # Warehouse Waiter
-The multifunction warehouse robot.
+**_The multifunction warehouse robot._**
 
 # Table of Contents
 
