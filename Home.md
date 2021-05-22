@@ -3,8 +3,6 @@ The multifunction warehouse robot.
 
 # Table of Contents
 
-**This is the table of contents of the different sections shown on this page, but you can find much more information about all the sections on each of the different repository wiki pages.**
-
    * [Abstract](#Abstract)
    * [Unity Simulation](#Unity-Simulation)
    * [Coppelia Simulation](#Coppelia-Simulation)
@@ -14,6 +12,8 @@ The multifunction warehouse robot.
    * [Hardware & 3D design](#Hardware--3D-design)
       * [Hardware Schemes](#Hardware-Schemes)
       * [3D Parts](#3D-Parts)
+
+_(You can find much more information about all the sections on each of the different repository wiki pages.)_
 
 
 # Abstract
