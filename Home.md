@@ -28,7 +28,7 @@ In the following sections, we explain a summary of the different features of the
 
 TODO
 
-# Coppelia Simulation
+# Coppelia Simulation ([📖](https://github.com/abel-gr/warehouse-robot/wiki/Coppelia-simulation))
 
 TODO
 
