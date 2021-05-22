@@ -1,16 +1,16 @@
 # Warehouse Robot
 
-## Table of contents of the summaries
+## Table of Contents
 
-**This is the table of contents of the summaries of the different sections shown on this page, but you can find much more information about all the sections on each of the different repository wiki pages.**
+**This is the table of contents of the different sections shown on this page, but you can find much more information about all the sections on each of the different repository wiki pages.**
 
    * [Abstract](#Abstract)
    * [Unity Simulation](#Unity-Simulation)
    * [Coppelia Simulation](#Coppelia-Simulation)
    * [Website & Google APIs](#Website-&-Google-APIs)
-      * [Website]()
-      * [Google APIs]()
-   * [Hardware & 3D design](#Hardware-and-3D-design)
+      * [Website](#Website)
+      * [Google APIs](#Google-APIs)
+   * [Hardware & 3D design](#Hardware-&-3D-design)
       * [Hardware Scheme](#Hardware-Scheme)
       * [3D Parts](#3D-Parts)
 
