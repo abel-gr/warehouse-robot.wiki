@@ -47,7 +47,7 @@ In addition, these 4 variables can be changed quickly in case you want to modify
 
 ## Autonomous robots
 
-Each robot is implemented to be able to work independently and alone in case the swarm did not exist. What the swarm script really does is, once it has determined which robot that it should assign to a task and location, it calls the robot script's own functions (more information about this process in the [Warehouse_node.cs script](#Warehouse_nodecs) and the [Robot.cs script](#Robotcs)).
+Each robot is implemented to be able to work independently and alone in case the swarm did not exist. What the swarm script really does is, once it has determined which robot that it should assign to a task and location, it calls the robot script's own functions (more information about this process in the [Warehouse_orders.cs section](#Warehouse_orderscs) and the [Robot.cs section](#Robotcs)).
 
 All robots have scripts for calculating optimal routes between the different nodes and they can follow the optimal route made up of different nodes to go from any point of the warehouse to any other. In case the robot is not in any node because it was outside the warehouse (for example if the robot is charging its battery and it is outside), the robot detects that it is not in any node and automatically finds the location of the closest node and goes towards it.
 
