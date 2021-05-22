@@ -31,21 +31,33 @@ This page describes the functionalities implemented in the Unity autonomous robo
 
 ## Coordinated robot swarm
 
-The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect. A formula numerically determines which robot is the most suitable among those available to be assigned to pick up a box. In addition, a script has been implemented that can be activated to carry out an automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots.
+The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect. A formula numerically determines which robot is the most suitable among those available to be assigned to pick up a box. 
+
+In addition, a script has been implemented that can be activated to carry out an automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots. When the training mode is enabled, after a certain number of orders processed by the robots, the weights of the formula used to determine which robot is the most suitable for picking an order are modified in each iteration. It repeats the process numerous times and saves the optimal values that minimize the total order processing time in _PlayerPrefs_ so that they persist after execution and can be used again.
 
 ## Nodes with single direction of circulation
 
-The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information from the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which they belong and are connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about this four variables in the scripts sections below of this page.
+The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information from the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which they belong and are connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about this four variables in the [Warehouse_node.cs script section](#Warehouse_nodecs) below of this page.
 
 In addition, these 4 variables can be changed quickly in case you want to modify the design of the warehouse. You can also add new nodes without having to indicate which are the edges, making the mapping really scalable.
 
 ## Autonomous robots
 
-Each robot is implemented to be able to work independently and alone if the swarm did not exist. What the swarm script really does is, once it has determined the robots that it should assign to the different tasks and locations, it calls the robot script's own functions (more information about this in the scripts sections below). All robots have scripts for calculating optimal routes between the different nodes, as well as systems to avoid collisions with other robots.
+Each robot is implemented to be able to work independently and alone in case the swarm did not exist. What the swarm script really does is, once it has determined which robot that it should assign to a task and location, it calls the robot script's own functions (more information about this process in the [Warehouse_node.cs script](#Warehouse_nodecs) and the [Robot.cs script](#Robotcs)).
+
+All robots have scripts for calculating optimal routes between the different nodes and they can follow the optimal route made up of different nodes to go from any point of the warehouse to any other. In case the robot is not in any node because it was outside the warehouse (for example if the robot is charging its battery and it is outside), the robot detects that it is not in any node and automatically finds the location of the closest node and goes towards it.
+
+Proximity sensors have been simulated through triggers and box colliders that allow robots to stop when they detect that they have a robot in front of them. In addition, they also stop giving priority to the robots that they detect on their right. Head-on collisions cannot occur because all nodes have a single direction of driving.
+
+The robot also obtains the angle between its direction and the vector of the location it wants to go, and automatically rotates the necessary degrees to always head straight to the target location.
+
+For more realism, servomotors and wheels have also been simulated to rotate depending on the same speed variable at which the robot moves, so that the faster the robot moves, the faster its wheels also rotate.
 
 ## Scalable robot arm script
 
-A fully scalable robotic arm control script has been designed so all the desired joints and axes can be easily added by quickly editing the gameobject settings from the Unity inspector. A simulation of a pneumatic actuator has been incorporated that is capable of picking up boxes and storing them into the robot basket.
+A fully scalable robotic arm control script has been designed so all the desired joints and axes can be easily added by quickly editing the gameobject settings from the Unity inspector. Allows you to configure each axis by adjusting its axes of rotation, its minimum and maximum angles, its rotation speed and its associated Transform Object.
+
+A simulation of a pneumatic actuator has been incorporated that is capable of picking up boxes and storing them into the robot basket.
 
 ***
 
@@ -80,6 +92,8 @@ The robot starts in the _NotReady_ state, since it is out of the warehouse and t
 Since it is in the _Available_ state, the _Warehouse_orders.cs_ script will assign the robot a box to pick up, and it will change the robot state to _OnWayToPick_. Once it reaches the location of the box, the robot itself will change its status to _PickingUp_, automatically locking the wheels and allowing the arm to move (in the other states the robotic arm is locked for safety). Once it have picked up the box, its status is _Available_ again. In case that the container is full, the robot itself will set the _OnWayToDrop_ status and go to the box unloading area. Otherwise, it will remain in _Available_ until the _Warehouse_orders.cs_ script assigns it another box to collect, and the process will start again.
 
 As we said, if the robot reaches its maximum box capacity, if it is in the _Available_ state, it automatically changes its own state to _OnWayToDrop_ so that the swarm does not assign it any more tasks, and it goes to the order unloading area. Once it arrives, it changes the status to _PrepareUnloading_, which means that it is rotating until it reaches the rotation with which it can unload the boxes correctly. Once rotated, it's status becomes _RampGoingDown_ while going down the ramp. Once unloaded the orders, the status is _Unloading_ while waiting for the boxes to be lowered onto a conveyor belt that places them in a large container for processing. Then its status changes to _RampGoingUp_ while the ramp goes up again. Once the ramp is fully up, it changes its status back to _Available_ so that it can be assigned another task.
+
+The robot is highly customizable and most of its variables can be modified directly from the Unity inspector, including its speed of movement, its speed of rotation and its maximum load capacity among others.
 
 ![Robot.cs](../raw/main/Simulation/Unity/screenshots/robot%20script.png)
 
