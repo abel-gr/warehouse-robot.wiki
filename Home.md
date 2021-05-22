@@ -47,6 +47,7 @@ The website offers a visual representation of the warehouse stock. As mentioned 
 
 To make possible many of the functionalities of the website, we have used some of the APIs offered by Google Cloud. Between them:
 * Firebase.
+* Cloud Functions API.
 * Speech to Text.
 * Vertex AI.
 
@@ -69,4 +70,4 @@ These are electronic schemes of both of the computers used in a robot.
 
 > ## 3D Parts
 
-TODO
+These are some of the parts that form each robot:
