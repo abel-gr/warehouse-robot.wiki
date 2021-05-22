@@ -6,26 +6,26 @@ This page describes the functionalities implemented in the Unity autonomous robo
 
 # Table of contents
 
-* [Simulation features](#Simulation-features)
-> * [Coordinated robot swarm](#Coordinated-robot-swarm)
-> * [Nodes with single direction of circulation](#Nodes-with-single-direction-of-circulation)
-> * [Autonomous robots](#Autonomous-robots)
-> * [Scalable robot arm script](#Scalable-robot-arm-script)
-* [Scripts information](#Scripts-information)
-> * [Robot.cs](#Robotcs)
-> * [Warehouse.cs](#Warehousecs)
-> * [Warehouse_orders.cs](#Warehouse_orderscs)
-> * [Warehouse_shelf.cs](#Warehouse_shelfcs)
-> * [Warehouse_node.cs](#Warehouse_nodecs)
-> * [OptimalRoute.cs](#OptimalRoutecs)
-> * [Robot_rightSensor.cs](#Robot_rightSensorcs)
-> * [NodesRow.cs](#NodesRowcs)
-> * [Robot_arm.cs](#Robot_armcs)
-> * [Warehouse_training.cs](#Warehouse_trainingcs)
-> * [CameraControl.cs](#CameraControlcs)
-> * [Robot_actuator.cs](#Robot_actuatorcs)
-> * [Warehouse_box.cs](#Warehouse_boxcs)
-> * [Robot_wheels.cs](#Robot_wheelscs)
+   * [Simulation features](#Simulation-features)
+      * [Coordinated robot swarm](#Coordinated-robot-swarm)
+      * [Nodes with single direction of circulation](#Nodes-with-single-direction-of-circulation)
+      * [Autonomous robots](#Autonomous-robots)
+      * [Scalable robot arm script](#Scalable-robot-arm-script)
+   * [Scripts information](#Scripts-information)
+      * [Robot.cs](#Robotcs)
+      * [Warehouse.cs](#Warehousecs)
+      * [Warehouse_orders.cs](#Warehouse_orderscs)
+      * [Warehouse_shelf.cs](#Warehouse_shelfcs)
+      * [Warehouse_node.cs](#Warehouse_nodecs)
+      * [OptimalRoute.cs](#OptimalRoutecs)
+      * [Robot_rightSensor.cs](#Robot_rightSensorcs)
+      * [NodesRow.cs](#NodesRowcs)
+      * [Robot_arm.cs](#Robot_armcs)
+      * [Warehouse_training.cs](#Warehouse_trainingcs)
+      * [CameraControl.cs](#CameraControlcs)
+      * [Robot_actuator.cs](#Robot_actuatorcs)
+      * [Warehouse_box.cs](#Warehouse_boxcs)
+      * [Robot_wheels.cs](#Robot_wheelscs)
 
 # Simulation features
 
@@ -33,15 +33,15 @@ This page describes the functionalities implemented in the Unity autonomous robo
 
 The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect. A formula numerically determines which robot is the most suitable among those available to be assigned to pick up a box. 
 
-In addition, a script has been implemented that can be activated to carry out an automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots. When the training mode is enabled, after a certain number of orders processed by the robots, the weights of the formula used to determine which robot is the most suitable for picking an order are modified in each iteration. It repeats the process numerous times and saves the optimal values that minimize the total order processing time in _PlayerPrefs_ so that they persist after execution and can be used again.
+In addition, a script has been implemented that can be activated to carry out automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots. When the training mode is enabled, after a certain number of orders processed by the robots, the weights of the formula used to determine which robot is the most suitable for picking an order are modified in each iteration. It repeats the process numerous times and saves the optimal values that minimize the total order processing time in _PlayerPrefs_ so that they persist after execution and can be used again.
 
 ![TrainingPlot](../raw/main/Simulation/Unity/screenshots/trainingPlot.png)
 
-If you want to add more robots to the swarm, all you have to do is to add the prefab of the robot that we have designed to the Unity scene all the times you want. All the scripts automatically detects in their start all the robots that are in the warehouse.
+If you want to add more robots to the swarm, all you have to do is to add the prefab of the robot that we have designed to the Unity scene all the times you want. All the scripts automatically detect in their start all the robots that are in the warehouse.
 
-## Nodes with single direction of circulation
+## Nodes with a single direction of circulation
 
-The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information from the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which they belong and are connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about this four variables in the [Warehouse_node.cs script section](#Warehouse_nodecs) below of this page.
+The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information from the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which they belong and are connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way, the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about these four variables in the [Warehouse_node.cs script section](#Warehouse_nodecs) below this page.
 
 In addition, these 4 variables can be changed quickly in case you want to modify the design of the warehouse. You can also add new nodes without having to indicate which are the edges, making the mapping really scalable.
 
@@ -53,13 +53,13 @@ All robots have scripts for calculating optimal routes between the different nod
 
 Proximity sensors have been simulated through triggers and box colliders that allow robots to stop when they detect that they have a robot in front of them. In addition, they also stop giving priority to the robots that they detect on their right. Head-on collisions cannot occur because all nodes have a single direction of driving.
 
-The robot also obtains the angle between its direction and the vector of the location it wants to go, and automatically rotates the necessary degrees to always head straight to the target location.
+The robot also obtains the angle between its direction and the vector of the location it wants to go and automatically rotates the necessary degrees to always head straight to the target location.
 
 For more realism, servomotors and wheels have also been simulated to rotate depending on the same speed variable at which the robot moves, so that the faster the robot moves, the faster its wheels also rotate.
 
 ## Scalable robot arm script
 
-A fully scalable robotic arm control script has been designed so all the desired joints and axes can be easily added by quickly editing the gameobject settings from the Unity inspector. Allows you to configure each axis by adjusting its axes of rotation, its minimum and maximum angles, its rotation speed and its associated Transform Object.
+A fully scalable robotic arm control script has been designed so all the desired joints and axes can be easily added by quickly editing the game object settings from the Unity inspector. Allows you to configure each axis by adjusting its axes of rotation, its minimum and maximum angles, its rotation speed, and its associated Transform Object.
 
 A simulation of a pneumatic actuator has been incorporated that is capable of picking up boxes and storing them into the robot basket.
 
@@ -67,7 +67,7 @@ More information about the robotic arm and the actuator can be found on the [Rob
 
 ## Unloading ramp
 
-When the robots detect that they have reached their maximum boxes load capacity, if they are in the _Available_ state, they automatically change their state to _OnWayToDrop_ and go to the unloading zone. There, the robots unload the boxes smoothly with its rotable ramp on a conveyor belt that takes them to a large container. You can read much more detailed information about this process and about robot state changes in the [Robot.cs script section](#Robotcs) further down this page.
+When the robots detect that they have reached their maximum box load capacity, if they are in the _Available_ state, they automatically change their state to _OnWayToDrop_ and go to the unloading zone. There, the robots unload the boxes smoothly with its rotatable ramp on a conveyor belt that takes them to a large container. You can read much more detailed information about this process and robot state changes in the [Robot.cs script section](#Robotcs) further down this page.
 
 ***
 
@@ -75,11 +75,11 @@ When the robots detect that they have reached their maximum boxes load capacity,
 
 ## Robot.cs
 
-Contains all the procedures that control the basic behavior of the robot. With only this script the robot is able to work by itself. It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path. Before going to each node, the robot detects its rotation respect to its target, to rotate appropriately and to go always forward the target. We allow the robots to know its own position in the Unity simulation because in the Hardware design we added a GPS sensor to them.
+Contains all the procedures that control the basic behavior of the robot. With only this script the robot is able to work by itself. It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path. Before going to each node, the robot detects its rotation in relation to its target, rotates appropriately, and to go always forward to the target. We allow the robots to know their own position in the Unity simulation because in the Hardware design we added a GPS sensor to them.
 
 Variable _containerCapacity_ is the total number of boxes that a robot can store in its container and variable _containerFilled_ is the number of boxes that are in the robot container.
 
-The robot has attached a _Robot_rightSensor.cs_ type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right and also stopping when having robots in front, waiting for them to go and avoiding collisions.
+The robot has attached a _Robot_rightSensor.cs_ typescript that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right and also stopping when having robots in front, waiting for them to go, and avoiding collisions.
 
 In case the robot needs to travel along a route between nodes but is not in a node yet, it automatically detects that situation and goes to its closest node, to then start the route correctly.
 
@@ -89,7 +89,7 @@ Each robot contains a state that allows the other scripts to know whether or not
 * Available: The robot is not performing any task and can be assigned to one.
 * OnWayToPick: The robot has been assigned an order to pick up and is on its way to the shelf location.
 * PickingUp: The robot has reached the shelf where the order to be picked up is located and is moving the robotic arm to pick it up.
-* OnWayToDrop: The robot has received the order to deliver the orders that it has picked up so far and that are stored in its basket.
+* OnWayToDrop: The robot has received the order to deliver the orders that it has picked up so far and that is stored in its basket.
 * PrepareUnloading: The robot has reached the order unloading area and is rotating until the necessary rotation to be able to unload the boxes correctly.
 * RampGoingDown: The robot ramp is going down so that the boxes on it can be unloaded into their cargo container.
 * Unloading: The robot is busy unloading its boxes.
@@ -97,11 +97,11 @@ Each robot contains a state that allows the other scripts to know whether or not
 
 The state of the robot also indicates itself what it can and cannot do. For example, in the _PickingUp_, _RampGoingDown_, _Unloading_, and _RampGoingUp_ states, the rotation of the robot and wheels is automatically locked.
 
-The robot starts in the _NotReady_ state, since it is out of the warehouse and therefore it is not in any node. The robot is able to detect it since it has the location of all the nodes. It finds its closest node and rotates to always go straight towards it. It begins to go towards him and once he arrives he changes his status to _Available_ because now the robot is located in one of the nodes of the warehouse.
+The robot starts in the _NotReady_ state since it is out of the warehouse and therefore it is not in any node. The robot is able to detect it since it has the location of all the nodes. It finds its closest node and rotates to always go straight towards it. It begins to go towards him and once he arrives he changes his status to _Available_ because now the robot is located in one of the nodes of the warehouse.
 
-Since it is in the _Available_ state, the _Warehouse_orders.cs_ script will assign the robot a box to pick up, and it will change the robot state to _OnWayToPick_. Once it reaches the location of the box, the robot itself will change its status to _PickingUp_, automatically locking the wheels and allowing the arm to move (in the other states the robotic arm is locked for safety). Once it have picked up the box, its status is _Available_ again. In case that the container is full, the robot itself will set the _OnWayToDrop_ status and go to the box unloading area. Otherwise, it will remain in _Available_ until the _Warehouse_orders.cs_ script assigns it another box to collect, and the process will start again.
+Since it is in the _Available_ state, the _Warehouse_orders.cs_ script will assign the robot a box to pick up, and it will change the robot state to _OnWayToPick_. Once it reaches the location of the box, the robot itself will change its status to _PickingUp_, automatically locking the wheels and allowing the arm to move (in the other states the robotic arm is locked for safety). Once it has picked up the box, its status is _Available_ again. In case that the container is full, the robot itself will set the _OnWayToDrop_ status and go to the box unloading area. Otherwise, it will remain in _Available_ until the _Warehouse_orders.cs_ script assigns it another box to collect, and the process will start again.
 
-As we said, if the robot reaches its maximum box capacity, if it is in the _Available_ state, it automatically changes its own state to _OnWayToDrop_ so that the swarm does not assign it any more tasks, and it goes to the order unloading area. Once it arrives, it changes the status to _PrepareUnloading_, which means that it is rotating until it reaches the rotation with which it can unload the boxes correctly. Once rotated, it's status becomes _RampGoingDown_ while going down the ramp. Once unloaded the orders, the status is _Unloading_ while waiting for the boxes to be lowered onto a conveyor belt that places them in a large container for processing. Then its status changes to _RampGoingUp_ while the ramp goes up again. Once the ramp is fully up, it changes its status back to _Available_ so that it can be assigned another task.
+As we said, if the robot reaches its maximum box capacity, if it is in the _Available_ state, it automatically changes its own state to _OnWayToDrop_ so that the swarm does not assign it any more tasks, and it goes to the order unloading area. Once it arrives, it changes the status to _PrepareUnloading_, which means that it is rotating until it reaches the rotation with which it can unload the boxes correctly. Once rotated, its status becomes _RampGoingDown_ while going down the ramp. Once unloaded the orders, the status is _Unloading_ while waiting for the boxes to be lowered onto a conveyor belt that places them in a large container for processing. Then its status changes to _RampGoingUp_ while the ramp goes up again. Once the ramp is fully up, it changes its status back to _Available_ so that it can be assigned another task.
 
 The robot is highly customizable and most of its variables can be modified directly from the Unity inspector, including its speed of movement, its speed of rotation and its maximum load capacity among others.
 
@@ -117,7 +117,7 @@ It has two lists: One of all the robots that are in the scene, and the other con
 
 It is in charge of assigning tasks to each robot, such as which orders to pick up and on which specific shelves, in an efficient and coordinated way with all the other robots. To decide which robot should be assigned to a task, a metric is calculated for all robots that have the status of _Available_, and the robot with the lowest metric is assigned. The calculation of the formula includes values such as the distance to the order, the number of orders processed and the capacity of each robot, and all the values have certain weights that are calculated in the _Warehouse_training.cs_ script.
 
-When the _Warehouse_orders.cs_ script decides which are the optimal robots to carry out a task, it calls the own functions of the _Robot.cs_ script of the chosen robot, so that each robot is in charge of carrying out the tasks assigned to it and change its own status back to _Available_ when it complete them, so that the _Warehouse_orders.cs_ script can assign the robot another task. This makes each robot autonomous and not dependent on the swarm.
+When the _Warehouse_orders.cs_ script decides which are the optimal robots to carry out a task, it calls the own functions of the _Robot.cs_ script of the chosen robot so that each robot is in charge of carrying out the tasks assigned to it and change its own status back to _Available_ when it completes them so that the _Warehouse_orders.cs_ script can assign the robot another task. This makes each robot autonomous and not dependent on the swarm.
 
 When it assigns a robot to pick up an order, it changes the robot status to _OnWayToPick_ to ensure that it does not accept any other tasks until it is finished.
 
@@ -135,11 +135,11 @@ If you want to add orders from a database or an external system, it is as simple
 
 ## Warehouse_node.cs
 
-The variable _Edge1_ contains an integer that represents a set of nodes that are connected along the Z axis. The same goes for the variable _Edge2_ for the X axis. This means that if two nodes have the same value in their variable _Edge1_, there is an edge between them that connects them along the Z axis. Doing this, the generation of edges in the warehouse is fully automated.
+The variable _Edge1_ contains an integer that represents a set of nodes that are connected along the Z-axis. The same goes for the variable _Edge2_ for the X-axis. This means that if two nodes have the same value in their variable _Edge1_, there is an edge between them that connects them along the Z-axis. By doing this, the generation of edges in the warehouse is fully automated.
 
 To avoid head-on collisions between the robots, one-way rails have been implemented in the warehouse. For this, each node has a unique direction in each axis (X and Z). They are represented in the variables _directionX_ and _directionZ_. When one of these two variables is _true_, it means that if the robot is in that node, it will be able to move towards a value of X (or Z depending on the variable) that is greater than the one it is, that is, in a positive direction. If it is false, it can only move in the negative direction. In this way, lane generation is also automated and works perfectly. 
 
-Furthermore, node variables, their directions, and their edge connections can be quickly changed from the Unity inspector. We have done it this way to allow the warehouse structure to be modified really quickly. It is highly scalable, since if you want to add new nodes it is only necessary to add the corresponding prefab that we have created to the scene and set only 4 variables from the Unity inspector. The robots will be able to circulate through them without problem and with the desired circulation restrictions without the need to modify any single line of code.
+Furthermore, node variables, their directions, and their edge connections can be quickly changed from the Unity inspector. We have done it this way to allow the warehouse structure to be modified really quickly. It is highly scalable since if you want to add new nodes it is only necessary to add the corresponding prefab that we have created to the scene and set only 4 variables from the Unity inspector. The robots will be able to circulate through them without a problem and with the desired circulation restrictions without the need to modify any single line of code.
 
 ![Warehouse_node.cs](../raw/main/Simulation/Unity/screenshots/Warehouse_node_script.png)
 
@@ -159,13 +159,13 @@ It contains a _RowID_ variable that is checked by the _Warehouse_node.cs_ object
 
 ## Robot_arm.cs
 
-It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics. The arm script is designed in such a way that you can add all the new joints that you want from the Unity Inspector's gameobject settings. You can also easily configure its axis of rotation and its minimum and maximum allowed angles.
+It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics. The arm script is designed in such a way that you can add all the new joints that you want from the Unity Inspector's game object settings. You can also easily configure its axis of rotation and its minimum and maximum allowed angles.
 
 ![Robot_arm.cs](../raw/main/Simulation/Unity/screenshots/robot%20arm%20script.png)
 
 ## Warehouse_training.cs
 
-When the training mode is enabled, after a certain number of orders processed by the robots, this script automatically modifies the weights of the formula used to determine which robot is the most suitable for picking an order. In each iteration the weights are modified with the inverse of the time it took for all the robots to process a certain number of orders specified in the _ordersPerIteration_ variable. It repeats the process numerous times and saves the optimal values that minimize the total order processing time. That optimal weights are saved in _PlayerPrefs_ so that they persist after execution and can be used again.
+When the training mode is enabled, after a certain number of orders are processed by the robots, this script automatically modifies the weights of the formula used to determine which robot is the most suitable for picking an order. In each iteration, the weights are modified with the inverse of the time it took for all the robots to process a certain number of orders specified in the _ordersPerIteration_ variable. It repeats the process numerous times and saves the optimal values that minimize the total order processing time. That optimal weights are saved in _PlayerPrefs_ so that they persist after execution and can be used again.
 
 ![TrainingPlot](../raw/main/Simulation/Unity/screenshots/trainingPlot.png)
 
@@ -176,7 +176,7 @@ It allows the person that is viewing the simulation to move comfortably around t
 * W: Move forward.
 * A: Move to the left.
 * D: Move to the right.
-* S: Move backwards.
+* S: Move backward.
 * Space: Move up.
 * LShift: Move down.
 * Escape: Show mouse.
@@ -189,10 +189,10 @@ Simulates the behavior of a pneumatic actuator by using triggers and box collide
 
 ## Warehouse_box.cs
 
-It is a simple script that allows to control the effects of gravity and position of the boxes when they are picked up by the pneumatic actuator.
+It is a simple script that allows controlling the effects of gravity and position of the boxes when they are picked up by the pneumatic actuator.
 
 ## Robot_wheels.cs
 
-It simulates the movement of the servo-motors and the wheels of each robot to which the script is associated. The speed of the wheels is passed as a parameter from the robot. In case of being stationary, this script also stops the servos and wheels.
+It stimulates the movement of the servo-motors and the wheels of each robot to which the script is associated. The speed of the wheels is passed as a parameter from the robot. In the case of being stationary, this script also stops the servos and wheels.
 
 ![Robot_wheels.cs](../raw/main/Simulation/Unity/screenshots/robot_wheels_script.png)
