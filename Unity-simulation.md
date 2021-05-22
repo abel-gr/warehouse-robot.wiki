@@ -35,6 +35,8 @@ The robots are assigned in a coordinated way to collect the different boxes from
 
 In addition, a script has been implemented that can be activated to carry out an automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots. When the training mode is enabled, after a certain number of orders processed by the robots, the weights of the formula used to determine which robot is the most suitable for picking an order are modified in each iteration. It repeats the process numerous times and saves the optimal values that minimize the total order processing time in _PlayerPrefs_ so that they persist after execution and can be used again.
 
+![TrainingPlot](../raw/main/Simulation/Unity/screenshots/trainingPlot.png)
+
 If you want to add more robots to the swarm, all you have to do is to add the prefab of the robot that we have designed to the Unity scene all the times you want. All the scripts automatically detects in their start all the robots that are in the warehouse.
 
 ## Nodes with single direction of circulation
@@ -107,6 +109,8 @@ The robot is highly customizable and most of its variables can be modified direc
 
 It has two lists: One of all the robots that are in the scene, and the other containing all the nodes in the warehouse. This script is responsible for initializing all nodes and robots, as well as ensuring that all robots are ready after going to their nearest node to start collecting orders for the first time. With the method _setRobotRoute_ this script can assign routes to the robots, from any node to any other, or specifying that it wants the route to start from the closest node where the robot is.
 
+![Warehouse.cs](../raw/main/Simulation/Unity/screenshots/Warehouse_script.png)
+
 ## Warehouse_orders.cs
 
 It is in charge of assigning tasks to each robot, such as which orders to pick up and on which specific shelves, in an efficient and coordinated way with all the other robots. To decide which robot should be assigned to a task, a metric is calculated for all robots that have the status of _Available_, and the robot with the lowest metric is assigned. The calculation of the formula includes values such as the distance to the order, the number of orders processed and the capacity of each robot, and all the values have certain weights that are calculated in the _Warehouse_training.cs_ script.
@@ -123,6 +127,8 @@ To know which orders need to be assigned, it checks the pending orders variable 
 
 It has variables with information about the products that the shelf contains, as well as its maximum and current quantity. It is capable of generating new orders that will be processed by the _Warehouse_orders.cs_ script. Contains a list with references to Warehouse_box.cs type objects that are the boxes located on that shelf.
 
+![Warehouse_shelf.cs](../raw/main/Simulation/Unity/screenshots/Warehouse_shelf_script.png)
+
 If you want to add orders from a database or an external system, it is as simple as modifying only the _products_to_pick_ variable of the shelves that you want to have pending orders. It is not necessary to modify anything else, since the _Warehouse_Orders.cs_ script will detect the change in that variable in all the _Warehouse_shelf.cs_ scripts and it will be in charge of controlling the swarm of robots, assigning the task to the optimal robot automatically without the need to change anything, making the ordering system very adaptable to other technologies.
 
 ## Warehouse_node.cs
@@ -133,7 +139,7 @@ To avoid head-on collisions between the robots, one-way rails have been implemen
 
 Furthermore, node variables, their directions, and their edge connections can be quickly changed from the Unity inspector. We have done it this way to allow the warehouse structure to be modified really quickly. It is highly scalable, since if you want to add new nodes it is only necessary to add the corresponding prefab that we have created to the scene and set only 4 variables from the Unity inspector. The robots will be able to circulate through them without problem and with the desired circulation restrictions without the need to modify any single line of code.
 
-![Warehouse_node.cs](../raw/main/Simulation/Unity/screenshots/warehouse%20node%20script.png)
+![Warehouse_node.cs](../raw/main/Simulation/Unity/screenshots/Warehouse_node_script.png)
 
 ## OptimalRoute.cs
 
@@ -171,6 +177,7 @@ It allows the person that is viewing the simulation to move comfortably around t
 * LShift: Move down.
 * Escape: Show mouse.
 * Mouse: Rotation
+* V: Toggle speed mode, between fast and slow camera speed movements.
 
 ## Robot_actuator.cs
 
@@ -183,3 +190,5 @@ It is a simple script that allows to control the effects of gravity and position
 ## Robot_wheels.cs
 
 It simulates the movement of the servo-motors and the wheels of each robot to which the script is associated. The speed of the wheels is passed as a parameter from the robot. In case of being stationary, this script also stops the servos and wheels.
+
+![Robot_wheels.cs](../raw/main/Simulation/Unity/screenshots/robot_wheels_script.png)
