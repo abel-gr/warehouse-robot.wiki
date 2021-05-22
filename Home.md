@@ -42,10 +42,6 @@ The website offers a visual representation of the warehouse stock. As mentioned 
 
 ![Website](../raw/main/website/screenshots/web_general.png)
 
-The following diagram summarizes the modules of the warehouse website graphically:
-
-![Scheme](../raw/main/website/screenshots/cloud%20scheme.png)
-
 ### Google APIs
 
 To make possible many of the functionalities of the website, we have used some of the APIs offered by Google Cloud. Between them:
@@ -53,12 +49,18 @@ To make possible many of the functionalities of the website, we have used some o
 * Speech to Text.
 * Vertex AI.
 
+The following diagram summarizes the modules of the warehouse website graphically:
+
+![Scheme](../raw/main/website/screenshots/cloud%20scheme.png)
+
 ## Hardware & 3D design
 
-blabla
+TODO
 
 ### Hardware Schemes
-blabla
+
+TODO
 
 ### 3D Parts
-blabla
+
+TODO
