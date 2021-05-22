@@ -37,13 +37,13 @@ TODO
 A web page has also been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create the orders for the robots.
 To make possible some of the functionalities of this website, several Google Cloud APIs have been used.
 
-## Website
+> ## Website
 
 The website offers a visual representation of the warehouse stock. As mentioned above, it also allows operators to create orders either manually with buttons and text dialogues or with their own voice.
 
 ![Website](../raw/main/website/screenshots/web_general.png)
 
-## Google APIs
+> ## Google APIs
 
 To make possible many of the functionalities of the website, we have used some of the APIs offered by Google Cloud. Between them:
 * Firebase.
@@ -58,7 +58,7 @@ The following diagram summarizes the modules of the warehouse website graphicall
 
 Each robot of the swarm is the same, and they are formed by some 3D parts and the hardware and electronic pieces needed to make them perform.
 
-## Hardware Schemes
+> ## Hardware Schemes
 
 These are electronic schemes of both of the computers used in a robot.
 * Arduino
@@ -67,6 +67,6 @@ These are electronic schemes of both of the computers used in a robot.
 * Raspberry Pi
 <img src="https://github.com/abel-gr/warehouse-robot/blob/38a4724346a7a26a165cbe7cbfec180891aefbc8/imgs/schemes/RaspberryPi%20Scheme.png" alt="RaspScheme" width="700"/>
 
-## 3D Parts
+> ## 3D Parts
 
 TODO
