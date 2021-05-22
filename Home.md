@@ -2,13 +2,16 @@
 
 ## Table of contents of the summaries
 
-**This is the table of contents of the summaries of the different sections shown in this page, but you can find much more information about all the sections on each of the different repository wiki pages.**
+**This is the table of contents of the summaries of the different sections shown on this page, but you can find much more information about all the sections on each of the different repository wiki pages.**
 
 * [Abstract](#Abstract)
 * [Unity Simulation](#Unity-Simulation)
 * [Coppelia Simulation](#Coppelia-Simulation)
-* [Website and speech to text to create new orders](#Website-and-speech-to-text-to-create-new-orders)
-* [Hardware and 3D design](#Hardware-and-3D-design)
+* [Website & Google APIs](#Website-&-Google-APIs)
+* [Hardware & 3D design](#Hardware-and-3D-design)
+> * [Hardware Scheme](#Hardware-Scheme)
+> * [3D Parts](#3D-Parts)
+
 
 ## Abstract
 
@@ -26,7 +29,7 @@ TODO
 
 TODO
 
-## Website and speech to text to create new orders
+## Website & Google APIs
 
 The warehouse website allows operators to create orders manually with buttons and text dialogues, as well as with their own voice. The web is stored on Firebase Hosting.
 
@@ -38,4 +41,10 @@ The following diagram summarizes the modules of the warehouse website in a graph
 
 ## Hardware and 3D design
 
-TODO
+blabla
+
+### Hardware Scheme
+blabla
+
+### 3D Parts
+blabla
