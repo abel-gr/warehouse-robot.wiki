@@ -41,7 +41,7 @@ The following diagram summarizes the modules of the warehouse website in a graph
 
 ![Scheme](../raw/main/website/screenshots/cloud%20scheme.png)
 
-## Hardware and 3D design
+## Hardware & 3D design
 
 blabla
 
