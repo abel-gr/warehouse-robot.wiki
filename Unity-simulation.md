@@ -53,12 +53,17 @@ A fully scalable robotic arm control script has been designed so all the desired
 
 ## Robot.cs
 
-Contains all the procedures that control the basic behavior of the robot. With only this script the robot is able to work by itself. It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path. Before going to each node, the robot detects its rotation respect to its target, to rotate appropriately and to go forward the target. We allow the robots to know its own position in the Unity simulation because in the Hardware design we added a GPS sensor to them.
+Contains all the procedures that control the basic behavior of the robot. With only this script the robot is able to work by itself. It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path. Before going to each node, the robot detects its rotation respect to its target, to rotate appropriately and to go always forward the target. We allow the robots to know its own position in the Unity simulation because in the Hardware design we added a GPS sensor to them.
 
 Variable _containerCapacity_ is the total number of boxes that a robot can store in its container and variable _containerFilled_ is the number of boxes that are in the robot container.
 
+The robot has attached a _Robot_rightSensor.cs_ type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right and also stopping when having robots in front, waiting for them to go and avoiding collisions.
+
+In case the robot needs to travel along a route between nodes but is not in a node yet, it automatically detects that situation and goes to its closest node, to then start the route correctly.
+
 Each robot contains a state that allows the other scripts to know whether or not they can assign tasks to each robot:
 
+* NotReady: The robot has not yet reached its closest node and is not yet ready to receive any tasks.
 * Available: The robot is not performing any task and can be assigned to one.
 * OnWayToPick: The robot has been assigned an order to pick up and is on its way to the shelf location.
 * PickingUp: The robot has reached the shelf where the order to be picked up is located and is moving the robotic arm to pick it up.
@@ -67,13 +72,14 @@ Each robot contains a state that allows the other scripts to know whether or not
 * RampGoingDown: The robot ramp is going down so that the boxes on it can be unloaded into their cargo container.
 * Unloading: The robot is busy unloading its boxes.
 * RampGoingUp: The ramp is going up again after the boxes are unloaded.
-* NotReady: The robot has not yet reached its closest node and is not yet ready to receive any tasks.
 
-It has attached a _Robot_rightSensor.cs_ type script that indicates when the sensor detects other robots. This is used for robots to automatically prioritize other robots that are in their right and also stopping when having robots in front, waiting for them to go and avoiding collisions.
+The state of the robot also indicates itself what it can and cannot do. For example, in the _PickingUp_, _RampGoingDown_, _Unloading_, and _RampGoingUp_ states, the rotation of the robot and wheels is automatically locked.
 
-In case the robot needs to travel along a route between nodes but is not in a node yet, it automatically detects it and goes to its closest node, to then start the route correctly.
+The robot starts in the _NotReady_ state, since it is out of the warehouse and therefore it is not in any node. The robot is able to detect it since it has the location of all the nodes. It finds its closest node and rotates to always go straight towards it. It begins to go towards him and once he arrives he changes his status to _Available_ because now the robot is located in one of the nodes of the warehouse.
 
-When the robot reaches its maximum box capacity, if it is in the _Available_ state, it automatically changes its own state to _OnWayToDrop_ so that the swarm does not assign it any more tasks, and it goes to the order unloading area. Once it arrives, it changes the status to _PrepareUnloading_, which means that it is rotating until it reaches the rotation with which it can unload the boxes correctly. Once rotated, it's status becomes _RampGoingDown_ while going down the ramp. Once unloaded the orders, the status is _Unloading_ while waiting for the boxes to be lowered onto a conveyor belt that places them in a large container for processing. Then its status changes to _RampGoingUp_ while the ramp goes up again. Once the ramp is fully up, it changes its status back to _Available_ so that it can be assigned another task.
+Since it is in the _Available_ state, the _Warehouse_orders.cs_ script will assign the robot a box to pick up, and it will change the robot state to _OnWayToPick_. Once it reaches the location of the box, the robot itself will change its status to _PickingUp_, automatically locking the wheels and allowing the arm to move (in the other states the robotic arm is locked for safety). Once it have picked up the box, its status is _Available_ again. In case that the container is full, the robot itself will set the _OnWayToDrop_ status and go to the box unloading area. Otherwise, it will remain in _Available_ until the _Warehouse_orders.cs_ script assigns it another box to collect, and the process will start again.
+
+As we said, if the robot reaches its maximum box capacity, if it is in the _Available_ state, it automatically changes its own state to _OnWayToDrop_ so that the swarm does not assign it any more tasks, and it goes to the order unloading area. Once it arrives, it changes the status to _PrepareUnloading_, which means that it is rotating until it reaches the rotation with which it can unload the boxes correctly. Once rotated, it's status becomes _RampGoingDown_ while going down the ramp. Once unloaded the orders, the status is _Unloading_ while waiting for the boxes to be lowered onto a conveyor belt that places them in a large container for processing. Then its status changes to _RampGoingUp_ while the ramp goes up again. Once the ramp is fully up, it changes its status back to _Available_ so that it can be assigned another task.
 
 ![Robot.cs](../raw/main/Simulation/Unity/screenshots/robot%20script.png)
 
@@ -86,6 +92,8 @@ It has two lists: One of all the robots that are in the scene, and the other con
 It is in charge of assigning tasks to each robot, such as which orders to pick up and on which specific shelves, in an efficient and coordinated way with all the other robots. To decide which robot should be assigned to a task, a metric is calculated for all robots that have the status of _Available_, and the robot with the lowest metric is assigned. The calculation of the formula includes values such as the distance to the order, the number of orders processed and the capacity of each robot, and all the values have certain weights that are calculated in the _Warehouse_training.cs_ script.
 
 When the _Warehouse_orders.cs_ script decides which are the optimal robots to carry out a task, it calls the own functions of the _Robot.cs_ script of the chosen robot, so that each robot is in charge of carrying out the tasks assigned to it and change its own status back to _Available_ when it complete them, so that the _Warehouse_orders.cs_ script can assign the robot another task. This makes each robot autonomous and not dependent on the swarm.
+
+When it assigns a robot to pick up an order, it changes the robot status to _OnWayToPick_ to ensure that it does not accept any other tasks until it is finished.
 
 There is also a basic assignment system that assigns the tasks to the first robot that is available in case you do not want to use the advanced assignment that uses metrics and weights. However, the advanced system is really quick to calculate.
 
