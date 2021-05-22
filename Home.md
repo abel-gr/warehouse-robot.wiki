@@ -103,5 +103,5 @@ These are some of the parts that form the robot:
 * Shorter upper arm:
 <img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/shorter_upperarm.png" alt="3dshorterupperarm" width="300"/>
 
-#Video
+# Video
 A short video showing all the functionalities of the project.
