@@ -11,7 +11,7 @@
       * [Website](#Website)
       * [Google APIs](#Google-APIs)
    * [Hardware & 3D design](#Hardware--3D-design)
-      * [Hardware Scheme](#Hardware-Scheme)
+      * [Hardware Schemes](#Hardware-Schemes)
       * [3D Parts](#3D-Parts)
 
 
@@ -38,7 +38,7 @@ To make possible some of the functionalities of this website, several Google Clo
 
 ### Website
 
-The website offers a visual representation of the warehouse stock. And, as mentioned above, it allows operators to create orders either manually with buttons and text dialogues or with their own voice.
+The website offers a visual representation of the warehouse stock. As mentioned above, it also allows operators to create orders either manually with buttons and text dialogues or with their own voice.
 
 ![Website](../raw/main/website/screenshots/web_general.png)
 
@@ -48,11 +48,16 @@ The following diagram summarizes the modules of the warehouse website graphicall
 
 ### Google APIs
 
+To make possible many of the functionalities of the website, we have used some of the APIs offered by Google Cloud. Between them:
+* Firebase.
+* Speech to Text.
+* Vertex AI.
+
 ## Hardware & 3D design
 
 blabla
 
-### Hardware Scheme
+### Hardware Schemes
 blabla
 
 ### 3D Parts
