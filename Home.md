@@ -33,9 +33,12 @@ TODO
 
 ## Website & Google APIs
 
+A web page has also been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create the orders for the robots.
+To make possible some of the functionalities of this website, several Google Cloud APIs have been used.
+
 ### Website
 
-The warehouse website allows operators to create orders manually with buttons and text dialogues, as well as with their own voice. The web is stored on Firebase Hosting.
+The website offers a visual representation of the warehouse stock. And, as mentioned above, it allows operators to create orders either manually with buttons and text dialogues or with their own voice.
 
 ![Website](../raw/main/website/screenshots/web_general.png)
 
