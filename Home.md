@@ -24,15 +24,15 @@ Each robot is formed by a base capable of moving thanks to a set of wheels. This
 
 In the following sections, we explain a summary of the different features of the robot, **but more information can be seen in the different pages of the repository wiki**.
 
-# Unity Simulation ([📖](https://github.com/abel-gr/warehouse-robot/wiki/Unity-simulation))
+# Unity Simulation ([📖](https://github.com/abel-gr/warehouse-robot/wiki/Unity-simulation "Unity Simulation Wiki"))
 
 TODO
 
-# Coppelia Simulation ([📖](https://github.com/abel-gr/warehouse-robot/wiki/Coppelia-simulation))
+# Coppelia Simulation ([📖](https://github.com/abel-gr/warehouse-robot/wiki/Coppelia-simulation "Coppelia Simulation Wiki"))
 
 TODO
 
-# Website & Google APIs ([📖](https://github.com/abel-gr/warehouse-robot/wiki/Website-&-Google-APIS))
+# Website & Google APIs ([📖](https://github.com/abel-gr/warehouse-robot/wiki/Website-&-Google-APIS "Website & Google APIs Wiki"))
 
 A web page has also been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create the orders for the robots.
 To make possible some of the functionalities of this website, several Google Cloud APIs have been used.
@@ -55,19 +55,20 @@ The following diagram summarizes the modules of the warehouse website graphicall
 
 ![WebScheme](../raw/main/website/screenshots/cloud%20scheme.png)
 
-# Hardware & 3D design ([📖](https://github.com/abel-gr/warehouse-robot/wiki/Hardware-&-3D-design))
+# Hardware & 3D design ([📖](https://github.com/abel-gr/warehouse-robot/wiki/Hardware-&-3D-design "Hardware & 3D design Wiki"))
 
 Each robot of the swarm is the same, and they are formed by some 3D parts and the hardware and electronic pieces needed to make them perform.
 
 > ## Hardware Schemes
 
 These are electronic schemes of both of the computers used in a robot.
-* Arduino
+* Arduino:
 <img src="https://github.com/abel-gr/warehouse-robot/blob/38a4724346a7a26a165cbe7cbfec180891aefbc8/imgs/schemes/Arduino%20Scheme.png" alt="ArduinoScheme" width="700"/>
 
-* Raspberry Pi
+* Raspberry Pi:
 <img src="https://github.com/abel-gr/warehouse-robot/blob/38a4724346a7a26a165cbe7cbfec180891aefbc8/imgs/schemes/RaspberryPi%20Scheme.png" alt="RaspScheme" width="700"/>
 
 > ## 3D Parts
 
 These are some of the parts that form each robot:
+
