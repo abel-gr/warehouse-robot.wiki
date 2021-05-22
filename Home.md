@@ -1,6 +1,7 @@
 # Warehouse Waiter
+The multifunction warehouse robot.
 
-## Table of Contents
+# Table of Contents
 
 **This is the table of contents of the different sections shown on this page, but you can find much more information about all the sections on each of the different repository wiki pages.**
 
@@ -15,7 +16,7 @@
       * [3D Parts](#3D-Parts)
 
 
-## Abstract
+# Abstract
 
 Our robot works around a warehouse moving and organizing inventory. We have done a simulation in Coppelia in which low-level tasks such as the inverse kinematics of the robotic arm and image recognition tasks are seen. We have also implemented a simulation in Unity in which we abstract from those low-level details and focus on showing the operation of a bigger warehouse with many of our robots, working as a swarm so that the tasks are distributed efficiently between all of them.
 
@@ -23,26 +24,26 @@ Each robot is formed by a base capable of moving thanks to a set of wheels. This
 
 In the following sections, we explain a summary of the different features of the robot, **but more information can be seen in the different pages of the repository wiki**.
 
-## Unity Simulation
+# Unity Simulation
 
 TODO
 
-## Coppelia Simulation
+# Coppelia Simulation
 
 TODO
 
-## Website & Google APIs
+# Website & Google APIs
 
 A web page has also been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create the orders for the robots.
 To make possible some of the functionalities of this website, several Google Cloud APIs have been used.
 
-### Website
+## Website
 
 The website offers a visual representation of the warehouse stock. As mentioned above, it also allows operators to create orders either manually with buttons and text dialogues or with their own voice.
 
 ![Website](../raw/main/website/screenshots/web_general.png)
 
-### Google APIs
+## Google APIs
 
 To make possible many of the functionalities of the website, we have used some of the APIs offered by Google Cloud. Between them:
 * Firebase.
@@ -53,19 +54,19 @@ The following diagram summarizes the modules of the warehouse website graphicall
 
 ![WebScheme](../raw/main/website/screenshots/cloud%20scheme.png)
 
-## Hardware & 3D design
+# Hardware & 3D design
 
 Each robot of the swarm is the same, and they are formed by some 3D parts and the hardware and electronic pieces needed to make them perform.
 
-### Hardware Schemes
+## Hardware Schemes
 
 These are electronic schemes of both of the computers used in a robot.
 * Arduino
-![RaspScheme](../raw/main/imgs/schemes/Arduino%20Scheme.png =500x)
+<img src="https://github.com/abel-gr/warehouse-robot/blob/38a4724346a7a26a165cbe7cbfec180891aefbc8/imgs/schemes/Arduino%20Scheme.png" alt="ArduinoScheme" style="width:300px;"/>
 
 * Raspberry Pi
-![RaspScheme](../raw/main/imgs/schemes/RaspberryPi%20Scheme.png =500x)
+<img src="https://github.com/abel-gr/warehouse-robot/blob/38a4724346a7a26a165cbe7cbfec180891aefbc8/imgs/schemes/RaspberryPi%20Scheme.png" style="width:300px;"/>
 
-### 3D Parts
+## 3D Parts
 
 TODO
