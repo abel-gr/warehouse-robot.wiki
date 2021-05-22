@@ -61,7 +61,7 @@ Each robot of the swarm is the same, and they are formed by some 3D parts and th
 
 These are electronic schemes of both of the computers used in a robot.
 * Arduino
-![ArduinoScheme](imgs/schemes/Arduino Scheme.png)
+<img src="https://github.com/abel-gr/warehouse-robot/blob/38a4724346a7a26a165cbe7cbfec180891aefbc8/imgs/schemes/Arduino%20Scheme.png" alt="ArduinoScheme" width="500"/>
 
 * Raspberry Pi
 ![RaspScheme](../raw/main/imgs/schemes/RaspberryPi Scheme.png)
