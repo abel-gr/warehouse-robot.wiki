@@ -63,7 +63,7 @@ A simulation of a pneumatic actuator has been incorporated that is capable of pi
 
 ## Unloading ramp
 
-When the robots detect that they have reached their maximum load capacity, if they are in the Available state, they automatically change their state to OnWayToDrop and go to the unloading zone. There, by means of a ramp, they unload the boxes gently on a conveyor belt that takes them to a large container. You can see much more detailed information about this process and about robot state changes in the [Robot.cs script documentation](#Robotcs) further down this page.
+When the robots detect that they have reached their maximum boxes load capacity, if they are in the _Available_ state, they automatically change their state to _OnWayToDrop_ and go to the unloading zone. There, the robots unload the boxes smoothly with its rotable ramp on a conveyor belt that takes them to a large container. You can read much more detailed information about this process and about robot state changes in the [Robot.cs script documentation](#Robotcs) further down this page.
 
 ***
 
