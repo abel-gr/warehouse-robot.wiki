@@ -14,7 +14,7 @@
       * [3D Parts](#3D-Parts)
    * [Video](#Video)
 
-_(📖 You can find much more information about all the sections on each of the different repository wiki pages.)_
+(📖 _You can find much more information about all the sections on each of the different repository wiki pages._)
 
 
 # Abstract
