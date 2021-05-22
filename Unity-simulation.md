@@ -63,9 +63,11 @@ A fully scalable robotic arm control script has been designed so all the desired
 
 A simulation of a pneumatic actuator has been incorporated that is capable of picking up boxes and storing them into the robot basket.
 
+More information about the robotic arm and the actuator can be found on the [Robot_arm.cs section](#Robot_armcs) and the [Robot_actuator.cs section](#Robot_actuatorcs).
+
 ## Unloading ramp
 
-When the robots detect that they have reached their maximum boxes load capacity, if they are in the _Available_ state, they automatically change their state to _OnWayToDrop_ and go to the unloading zone. There, the robots unload the boxes smoothly with its rotable ramp on a conveyor belt that takes them to a large container. You can read much more detailed information about this process and about robot state changes in the [Robot.cs script documentation](#Robotcs) further down this page.
+When the robots detect that they have reached their maximum boxes load capacity, if they are in the _Available_ state, they automatically change their state to _OnWayToDrop_ and go to the unloading zone. There, the robots unload the boxes smoothly with its rotable ramp on a conveyor belt that takes them to a large container. You can read much more detailed information about this process and about robot state changes in the [Robot.cs script section](#Robotcs) further down this page.
 
 ***
 
