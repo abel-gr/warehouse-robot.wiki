@@ -85,7 +85,9 @@ It has two lists: One of all the robots that are in the scene, and the other con
 
 It is in charge of assigning tasks to each robot, such as which orders to pick up and on which specific shelves, in an efficient and coordinated way with all the other robots. To decide which robot should be assigned to a task, a metric is calculated for all robots that have the status of _Available_, and the robot with the lowest metric is assigned. The calculation of the formula includes values such as the distance to the order, the number of orders processed and the capacity of each robot, and all the values have certain weights that are calculated in the _Warehouse_training.cs_ script.
 
-When the _Warehouse_orders.cs_ script decides which are the optimal robots to carry out a task, it calls the own functions of the _Robot.cs_ script of the chosen robot, so that each robot is in charge of carrying out the tasks assigned to it and change its own status back to Available when it complete them, so that the _Warehouse_orders.cs_ script can assign the robot another task.
+When the _Warehouse_orders.cs_ script decides which are the optimal robots to carry out a task, it calls the own functions of the _Robot.cs_ script of the chosen robot, so that each robot is in charge of carrying out the tasks assigned to it and change its own status back to _Available_ when it complete them, so that the _Warehouse_orders.cs_ script can assign the robot another task. This makes each robot autonomous and not dependent on the swarm.
+
+There is also a basic assignment system that assigns the tasks to the first robot that is available in case you do not want to use the advanced assignment that uses metrics and weights. However, the advanced system is really quick to calculate.
 
 To know which orders need to be assigned, it checks the pending orders variable of the objects of type _Warehouse_shelf.cs_.
 
@@ -127,7 +129,7 @@ It is a highly scalable script that contains information about each of the robot
 
 ## Warehouse_training.cs
 
-When the training mode is enabled, after a certain number of orders processed by the robots, this script automatically modifies the weights of the formula used to determine which robot is the most suitable for picking an order. It repeats the process numerous times and saves the optimal values that minimize the total order processing time.
+When the training mode is enabled, after a certain number of orders processed by the robots, this script automatically modifies the weights of the formula used to determine which robot is the most suitable for picking an order. In each iteration the weights are modified with the inverse of the time it took for all the robots to process a certain number of orders specified in the _ordersPerIteration_ variable. It repeats the process numerous times and saves the optimal values that minimize the total order processing time. That optimal weights are saved in _PlayerPrefs_ so that they persist after execution and can be used again.
 
 ## CameraControl.cs
 
