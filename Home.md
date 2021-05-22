@@ -70,5 +70,6 @@ These are electronic schemes of both of the computers used in a robot.
 
 > ## 3D Parts
 
-These are some of the parts that form each robot:
+These are some of the parts that form the robot:
 
+<img src="https://github.com/abel-gr/warehouse-robot/blob/38a4724346a7a26a165cbe7cbfec180891aefbc8/imgs/schemes/RaspberryPi%20Scheme.png" alt="RaspScheme" width="300"/>
