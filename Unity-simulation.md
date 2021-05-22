@@ -165,6 +165,8 @@ It is a highly scalable script that contains information about each of the robot
 
 When the training mode is enabled, after a certain number of orders processed by the robots, this script automatically modifies the weights of the formula used to determine which robot is the most suitable for picking an order. In each iteration the weights are modified with the inverse of the time it took for all the robots to process a certain number of orders specified in the _ordersPerIteration_ variable. It repeats the process numerous times and saves the optimal values that minimize the total order processing time. That optimal weights are saved in _PlayerPrefs_ so that they persist after execution and can be used again.
 
+![TrainingPlot](../raw/main/Simulation/Unity/screenshots/trainingPlot.png)
+
 ## CameraControl.cs
 
 It allows the person that is viewing the simulation to move comfortably around the scene, rotating the camera with the mouse and moving around the warehouse with the following controls:
