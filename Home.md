@@ -51,15 +51,20 @@ To make possible many of the functionalities of the website, we have used some o
 
 The following diagram summarizes the modules of the warehouse website graphically:
 
-![Scheme](../raw/main/website/screenshots/cloud%20scheme.png)
+![WebScheme](../raw/main/website/screenshots/cloud%20scheme.png)
 
 ## Hardware & 3D design
 
-TODO
+Each robot of the swarm is the same, and they are formed by some 3D parts and the hardware and electronic pieces needed to make them perform.
 
 ### Hardware Schemes
 
-TODO
+These are electronic schemes of both of the computers used in a robot.
+* Arduino
+![ArduinoScheme](../raw/main/imgs/schemes/Arduino Scheme.png)
+
+* Raspberry Pi
+![RaspScheme](../raw/main/imgs/schemes/RaspberryPi Scheme.png)
 
 ### 3D Parts
 
