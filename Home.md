@@ -1,4 +1,4 @@
-# Warehouse Robot
+# Warehouse Waiter
 
 ## Table of Contents
 
