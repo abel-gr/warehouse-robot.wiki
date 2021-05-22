@@ -13,7 +13,7 @@ The multifunction warehouse robot.
       * [Hardware Schemes](#Hardware-Schemes)
       * [3D Parts](#3D-Parts)
 
-_(You can find much more information about all the sections on each of the different repository wiki pages.)_
+_(📖 You can find much more information about all the sections on each of the different repository wiki pages.)_
 
 
 # Abstract
