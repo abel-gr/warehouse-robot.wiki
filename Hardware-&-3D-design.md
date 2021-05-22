@@ -27,3 +27,5 @@ Here there is the Raspberry Pi's scheme:
 <img src="https://github.com/abel-gr/warehouse-robot/blob/38a4724346a7a26a165cbe7cbfec180891aefbc8/imgs/schemes/RaspberryPi%20Scheme.png" alt="RaspScheme" width="1000"/>
 
 # 3D Parts
+
+TODO
