@@ -47,3 +47,6 @@ Through a dialog with text inputs, as shown in the image below, the operator can
 There is also a convenient drop-down view with the different pending orders divided into each of the sections.
 
 ![Legend](../raw/main/website/screenshots/list.png)
+
+
+###### _[BACK HOME](https://github.com/abel-gr/warehouse-robot/wiki)_
