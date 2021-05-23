@@ -151,7 +151,7 @@ It has a recursive backtracking algorithm to calculate the optimal path between 
 
 ## Robot_rightSensor.cs
 
-Using box colliders established as triggers, it simulates a sensor capable of detecting objects in front of and to the right of the robot.
+Using box colliders established as triggers, it simulates a sensor capable of detecting objects in front of and to the right of the robot. When it detects or stops detecting a collision, it modifies the _rightSensorCollision_ variable of the _Robot.cs_ to which it is associated, being the _Robot.cs_ the script in charge of determining what to do when the collision occurs (more info about the process can be found in the [Robot.cs section](#Robotcs)).
 
 ## NodesRow.cs
 
@@ -159,7 +159,7 @@ It contains a _RowID_ variable that is checked by the _Warehouse_node.cs_ object
 
 ## Robot_arm.cs
 
-It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics. The arm script is designed in such a way that you can add all the new joints that you want from the Unity Inspector's game object settings. You can also easily configure its axis of rotation and its minimum and maximum allowed angles.
+It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics. The arm script is designed in such a way that you can add all the new joints that you want from the Unity Inspector's game object settings without having to modify any line of code of this script. You can also easily configure its axis of rotation, its rotation speed and its minimum and maximum allowed angles from the Unity Inspector.
 
 ![Robot_arm.cs](../raw/main/Simulation/Unity/screenshots/robot%20arm%20script.png)
 
