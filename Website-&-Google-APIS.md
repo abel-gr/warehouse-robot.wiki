@@ -1,4 +1,4 @@
-A web page has also been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create the orders for the robots.
+A web page has been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create the orders for the robots.
 To make possible some of the functionalities of this website, several Google Cloud APIs have been used.
 
 # Website features
