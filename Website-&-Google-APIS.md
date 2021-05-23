@@ -19,7 +19,7 @@ The following diagram summarizes the modules of the warehouse website in a graph
 
 Orders for robots can be created with the voice using the record button. Audio is converted to text using Google's Speech to text API.
 
-TODO: añadir imagenes de la UI de crear con voz
+![VoicePrompts](../raw/main/website/screenshots/voice_%20prompts.png)
 
 The operator can select the language in which he is speaking from a drop-down list.
 
