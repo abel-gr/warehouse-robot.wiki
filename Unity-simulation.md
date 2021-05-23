@@ -1,8 +1,6 @@
 This page describes the functionalities implemented in the Unity autonomous robot swarm simulation and a description of each of the implemented scripts.
 
-![UnitySimulation1](../raw/master/Simulation/Unity/screenshots/UnitySimulation1.png)
-
-![UnitySimulation2](../raw/master/Simulation/Unity/screenshots/UnitySimulation2.png)
+![UnitySimulation1](../raw/master/Simulation/Unity/screenshots/gifs/over.gif)
 
 # Table of contents
 
