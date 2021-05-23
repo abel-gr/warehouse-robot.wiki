@@ -15,16 +15,20 @@ The following diagram summarizes the modules of the warehouse website in a graph
 
 ## Cloud Functions
 
-For the execution of the APIs, we decided to host their executions in Cloud Functions thanks to the [Cloud Functions API](https://cloud.google.com/functions/docs/reference/rest). This saved time and resources for the client. And on the other side, it made the coding easier, with this implementation we just needed to make a POST with the help of fetch() to the URL of the cloud function we wanted to execute. 
+For the execution of the APIs, we decided to host their executions in Cloud Functions thanks to the [Cloud Functions API](https://cloud.google.com/functions/docs/reference/rest). This saved time and resources for the client. And on the other side, it made the coding easier, with this implementation we just needed to make a POST with the help of fetch() to the URL of the cloud function we wanted to execute.
+
 ![CloudFunctions](../raw/master/website/screenshots/cloud_functions.png)
 
 ## Create voice commands with the _Speech-to-Text API_
 
-Orders for robots can be created with the voice using the voice prompts section. Audio is converted to text using Google's Speech to text API.
-
 ![VoicePrompts](../raw/master/website/screenshots/voice_%20prompts.png)
 
-The operator can select the language in which he is speaking from a drop-down list.
+Orders for robots can be created with the voice using the voice prompts section. There you first select the language you are going to talk in because we pass that parameter to the API so it can do a proper transcription. Then you just click the start recording button and when you finish you click the stop one. 
+
+![AudioEx](../raw/master/website/screenshots/audio_example.png)
+
+An audio element will appear so you can listen to what you said. Under it, you have a cancel button in case you are not happy with the result. Next to it you also have the upload button which will send the audio to the Speech to Text API.
+Once the API is done, an alert will appear telling.
 
 ## Translation of orders from any language with Google Translation API
 
