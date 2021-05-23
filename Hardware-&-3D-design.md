@@ -28,4 +28,14 @@ Here there is the Raspberry Pi's scheme:
 
 # 3D Parts
 
-TODO
+Regarding the design of the 3d pieces, as we did not have much experience with 3d modeling programs and we did not have much time, we decided to look for a model available on the internet. After a long search, we found [THIS](https://www.thingiverse.com/thing:3327968/files) design from the user [LoboCNC](https://www.thingiverse.com/lobocnc/designs) on [Thingiverse](https://www.thingiverse.com/).
+
+Once we had the arm, we only needed to create the design of the base and the basket using Tinkercad. For the arm actuator, (which carries the suction cup, the camera, and an ultrasonic sensor) we used the same model as the base but on a smaller scale.
+
+Finally, we only need a set of 2 wheels for the motorized front wheels and another set of 2 free or "crazy" wheels.
+
+The creator of the arm design included a tutorial for the building of the whole thing made by another user ([John Lauer](https://www.youtube.com/channel/UCmysy_KTozjivarUVG4mlPw)):
+
+* [Part 1](https://www.youtube.com/watch?v=tEbJV32GyYU).
+* [Part 2](https://www.youtube.com/watch?v=RdmdFIhCo4M).
+* [Part 3](https://www.youtube.com/watch?v=4o3d7_WZ_DQ).
