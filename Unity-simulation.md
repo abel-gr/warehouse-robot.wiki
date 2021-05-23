@@ -8,7 +8,7 @@ This page describes the functionalities implemented in the Unity autonomous robo
 
    * [Simulation features](#Simulation-features)
       * [Coordinated robot swarm](#Coordinated-robot-swarm)
-      * [Nodes with single direction of circulation](#Nodes-with-single-direction-of-circulation)
+      * [Nodes with a single direction of circulation](#Nodes-with-a-single-direction-of-circulation)
       * [Autonomous robots](#Autonomous-robots)
       * [Scalable robot arm script](#Scalable-robot-arm-script)
    * [Scripts information](#Scripts-information)
