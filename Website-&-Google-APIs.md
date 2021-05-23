@@ -27,7 +27,7 @@ Orders for robots can be created with the voice using the voice prompts section.
 
 ![AudioEx](../raw/master/website/screenshots/audio_example.png)
 
-An audio element will appear so you can listen to what you said. Under it, you have a cancel button in case you are not happy with the result. Next to it you also have the upload button which will send the audio to the Speech to Text API.
+An audio element will appear so you can listen to what you said. Under it, you have a cancel button in case you are not happy with the result. Next to it you also have the upload button, which will send the audio to the Speech to Text API.
 Once the API is done, an alert will appear telling.
 
 ## Translation of orders from any language with Google Translation API
