@@ -13,7 +13,7 @@ The following diagram summarizes the modules of the warehouse website in a graph
 
 ## Cloud Functions
 
-For the execution of the APIs, we decided to host their executions in Cloud Functions thanks to the [Cloud Functions API](https://cloud.google.com/functions/docs/reference/rest). This  
+For the execution of the APIs, we decided to host their executions in Cloud Functions thanks to the [Cloud Functions API](https://cloud.google.com/functions/docs/reference/rest). This saved time and resources for the client. And on the other side, it made the coding easier, with this implementation we just needed to make a POST with the help of fetch() to the URL of the cloud function we wanted to execute. 
 ![CloudFunctions](../raw/master/website/screenshots/cloud_functions.png)
 
 ## Create voice commands with the _Speech-to-Text API_
