@@ -1,7 +1,7 @@
 A web page has been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create the orders for the robots.
 To make possible some of the functionalities of this website, several Google Cloud APIs have been used.
 
-🌍 [_The WarehouseWaiter Web_](https://warehousewaiter.web.app)
+🌍 [_The WarehouseWaiter Control Web_](https://warehousewaiter.web.app)
 
 # Website features
 
