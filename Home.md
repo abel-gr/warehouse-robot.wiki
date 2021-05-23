@@ -3,6 +3,8 @@
 
 # Table of Contents
 
+<img align="right" src="" alt="wikiHomePic" width="300"/>
+
    * [Abstract](#Abstract)
    * [Unity Simulation](#Unity-Simulation-)
    * [Coppelia Simulation](#Coppelia-Simulation-)
