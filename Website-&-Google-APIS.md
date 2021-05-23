@@ -5,22 +5,22 @@ To make possible some of the functionalities of this website, several Google Clo
 
 The website offers a visual representation of the warehouse stock. As mentioned above, it also allows operators to create orders either manually with buttons and text dialogues or with their own voice.
 
-![Website](../raw/main/website/screenshots/web_general.png)
+![Website](../raw/master/website/screenshots/web_general.png)
 
 The following diagram summarizes the modules of the warehouse website in a graphical way:
 
-![Scheme](../raw/main/website/screenshots/cloud%20scheme.png)
+![Scheme](../raw/master/website/screenshots/cloud%20scheme.png)
 
 ## Cloud Functions
 
 For the execution of the APIs, we decided to host their executions in Cloud Functions thanks to the [Cloud Functions API](https://cloud.google.com/functions/docs/reference/rest). This  
-![CloudFunctions](../raw/main/website/screenshots/cloud_functions.png)
+![CloudFunctions](../raw/master/website/screenshots/cloud_functions.png)
 
 ## Create voice commands with the _Speech-to-Text API_
 
 Orders for robots can be created with the voice using the record button. Audio is converted to text using Google's Speech to text API.
 
-![VoicePrompts](../raw/main/website/screenshots/voice_%20prompts.png)
+![VoicePrompts](../raw/master/website/screenshots/voice_%20prompts.png)
 
 The operator can select the language in which he is speaking from a drop-down list.
 
@@ -38,23 +38,23 @@ Orders are stored in the Firebase Realtime Database so that they can be consulte
 
 The following image shows the map of the warehouse, where each box is a shelf. The number to the left of each shelf represents the number of orders left uncollected by the robots on that shelf, and the number to the right of the dash is the total stock.
 
-![Map](../raw/main/website/screenshots/map.png)
+![Map](../raw/master/website/screenshots/map.png)
 
 And here we can see a legend with the meaning of each color on the warehouse shelves:
 
-![Legend](../raw/main/website/screenshots/legend.png)
+![Legend](../raw/master/website/screenshots/legend.png)
 
 ## Creating manual orders for robots
 
 Through a dialog with text inputs, as shown in the image below, the operator can also create orders manually.
 
-![Legend](../raw/main/website/screenshots/manualOrder.png)
+![Legend](../raw/master/website/screenshots/manualOrder.png)
 
 ## Pending order list
 
 There is also a convenient drop-down view with the different pending orders divided into each of the sections.
 
-![Legend](../raw/main/website/screenshots/list.png)
+![Legend](../raw/master/website/screenshots/list.png)
 
 
 ###### _[BACK HOME](https://github.com/abel-gr/warehouse-robot/wiki)_
