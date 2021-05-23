@@ -20,7 +20,7 @@ For the execution of the APIs, we decided to host their executions in Cloud Func
 
 ## Create voice commands with the _Speech-to-Text API_
 
-Orders for robots can be created with the voice using the record button. Audio is converted to text using Google's Speech to text API.
+Orders for robots can be created with the voice using the voice prompts section. Audio is converted to text using Google's Speech to text API.
 
 ![VoicePrompts](../raw/master/website/screenshots/voice_%20prompts.png)
 
