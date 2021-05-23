@@ -29,7 +29,9 @@ This page describes the functionalities implemented in the Unity autonomous robo
 
 ## Coordinated robot swarm
 
-The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect. A formula numerically determines which robot is the most suitable among those available to be assigned to pick up a box. 
+The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect. A formula numerically determines which robot is the most suitable among those available to be assigned to pick up a box.
+
+![Swarm](../raw/master/Simulation/Unity/screenshots/gifs/initial.gif)
 
 In addition, a script has been implemented that can be activated to carry out automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots. When the training mode is enabled, after a certain number of orders processed by the robots, the weights of the formula used to determine which robot is the most suitable for picking an order are modified in each iteration. It repeats the process numerous times and saves the optimal values that minimize the total order processing time in _PlayerPrefs_ so that they persist after execution and can be used again.
 
@@ -41,19 +43,29 @@ If you want to add more robots to the swarm, all you have to do is to add the pr
 
 The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information from the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which they belong and are connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way, the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about these four variables in the [Warehouse_node.cs script section](#Warehouse_nodecs) below this page.
 
+![SingleDirection](../raw/master/Simulation/Unity/screenshots/gifs/nodesDirection.gif)
+
 In addition, these 4 variables can be changed quickly from the Unity Inspector of the Node's GameObject in case you want to modify the mapping of the warehouse. You can also add new nodes without having to specify the edges one by one. You just have to modify the four variables that we indicated. In this way, the warehouse and its node mapping are scalable almost instantly and very comfortably, and the robots will be able to circulate through the new nodes without a problem. The script that calculates the optimal routes between nodes will take into account the new nodes, their edge connections, and their driving directions. And all this without the need to modify a single line of code by the user, thanks to the scalable design that we have made of all our scripts.
 
 ## Autonomous robots
 
 All robots have scripts for calculating optimal routes between the different nodes and they can follow the optimal route made up of different nodes to go from any point of the warehouse to any other. In case the robot is not in any node because it was outside the warehouse (for example if the robot is charging its battery and it is outside), the robot detects that it is not in any node and automatically finds the location of the closest node and goes towards it.
 
+![Route](../raw/master/Simulation/Unity/screenshots/gifs/route.gif)
+
 Each robot is implemented to be able to work independently and alone in case the swarm did not exist. What the swarm script really does is, once it has determined which robot that it should assign to a task and location, it calls the robot script's own functions (more information about this process in the [Warehouse_orders.cs section](#Warehouse_orderscs) and the [Robot.cs section](#Robotcs)).
 
 Proximity sensors have been simulated through triggers and box colliders that allow robots to stop when they detect that they have a robot in front of them. In addition, they also stop giving priority to the robots that they detect on their right. Head-on collisions cannot occur because all nodes have a single direction of driving.
 
+![Sensor](../raw/master/Simulation/Unity/screenshots/gifs/sensor1.gif)
+
 The robot also obtains the angle between its direction and the vector of the location it wants to go and automatically rotates the necessary degrees to always head straight to the target location.
 
+![Robot rotation](../raw/master/Simulation/Unity/screenshots/gifs/robotRotation.gif)
+
 For more realism, servomotors and wheels have also been simulated to rotate depending on the same speed variable at which the robot moves, so that the faster the robot moves, the faster its wheels also rotate.
+
+![Wheels](../raw/master/Simulation/Unity/screenshots/gifs/wheels.gif)
 
 Each robot has a state that allows the other scripts to know what they can and cannot do with them, as well as the robot itself blocks or allows certain actions in each state. For example, the robotic arm is locked in all states except in the _PickingUp_ state. The robot can only receive new tasks in the _Available_ state. Also, in the _PickingUp_, _RampGoingDown_, _Unloading_, and _RampGoingUp_ states, the rotation of the robot and wheels is automatically locked. For more information about the robot states, its safety restrictions, and its transitions, you can refer to the [Robot.cs section](#Robotcs).
 
@@ -65,9 +77,13 @@ A simulation of a pneumatic actuator has been incorporated that is capable of pi
 
 More information about the robotic arm and the actuator can be found on the [Robot_arm.cs section](#Robot_armcs) and the [Robot_actuator.cs section](#Robot_actuatorcs).
 
+![Arm](../raw/master/Simulation/Unity/screenshots/gifs/arm.gif)
+
 ## Unloading ramp
 
 When the robots detect that they have reached their maximum box load capacity, if they are in the _Available_ state, they automatically change their state to _OnWayToDrop_ and go to the unloading zone. There, the robots unload the boxes smoothly with its rotatable ramp on a conveyor belt that takes them to a large container. You can read much more detailed information about this process and robot state changes in the [Robot.cs script section](#Robotcs) further down this page.
+
+![Ramp](../raw/master/Simulation/Unity/screenshots/gifs/ramp.gif)
 
 ***
 
