@@ -23,7 +23,7 @@ For the execution of the APIs, we decided to host their executions in Cloud Func
 
 ![VoicePrompts](../raw/master/website/screenshots/voice_%20prompts.png)
 
-Orders for robots can be created with the voice using the voice prompts section. There you first select the language you are going to talk in because we pass that parameter to the API so it can do a proper transcription. Then you just click the start recording button and when you finish you click the stop one. 
+Orders for robots can be created with the voice using the voice prompts section. There you first select the language you are going to talk in because we pass that parameter to the [Speech to Text](https://cloud.google.com/speech-to-text) so it can do a proper transcription. Then you just click the start recording button and when you finish you click the stop one. 
 
 ![AudioEx](../raw/master/website/screenshots/audio_example.png)
 
