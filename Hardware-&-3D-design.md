@@ -39,3 +39,38 @@ The creator of the arm design included a tutorial for the building of the whole 
 * [Part 1](https://www.youtube.com/watch?v=tEbJV32GyYU).
 * [Part 2](https://www.youtube.com/watch?v=RdmdFIhCo4M).
 * [Part 3](https://www.youtube.com/watch?v=4o3d7_WZ_DQ).
+
+As our project was simulation focused we have not used all the 3D models that the post offers, like the ones that support the servos or the gears, etc. Although we have not implemented them within the simulation, we have added those files in the [Extras](https://github.com/abel-gr/warehouse-robot/tree/main/3D%20Components/Extras) folder within the [3D Components](https://github.com/abel-gr/warehouse-robot/tree/main/3D%20Components).
+
+Here is a picture of every 3D model we used in the simulation:
+
+
+* Base & Basket:
+<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/base.png" alt="3dBase" width="300"/>
+
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/basket.png" alt="3dBasket" width="300"/>
+
+* Basecone & Shoulder plate:
+<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/basecone.png" alt="3dbasecone" width="300"/>
+
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/shoulderplate.png" alt="3dshoulderplate" width="300"/>
+
+* Shoulder shell & Shoulder cap:
+<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/shouldershell.png" alt="3dshouldershell" width="300"/>
+
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/shouldercap.png" alt="3dshouldercap" width="300"/>
+
+* Forearm & Elbow shell:
+<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/forearm.png" alt="3dforearm" width="300"/>
+
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/elbowshell.png" alt="3delbowshell" width="300"/>
+
+* Upper arm & Wirst shell:
+<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/upperarm.png" alt="3dupperarm" width="300"/>
+
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/wirstshell.png" alt="3dwirstshell" width="300"/>
+
+* Wirst cap & Shorter upper arm:
+<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/wirstcap.png" alt="3dwirstcap" width="300"/>
+
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/shorter_upperarm.png" alt="3dshorterupperarm" width="300"/>
