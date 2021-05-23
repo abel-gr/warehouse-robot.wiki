@@ -13,7 +13,7 @@ The following diagram summarizes the modules of the warehouse website in a graph
 
 ![Scheme](../raw/master/website/screenshots/cloud%20scheme.png)
 
-## Cloud Functions
+## _Cloud Functions_
 
 For the execution of the APIs, we decided to host their executions in Cloud Functions thanks to the [Cloud Functions API](https://cloud.google.com/functions/docs/reference/rest). This saved time and resources for the client. And on the other side, it made the coding easier, with this implementation we just needed to make a POST with the help of fetch() to the URL of the cloud function we wanted to execute.
 
@@ -30,7 +30,7 @@ Orders for robots can be created with the voice using the voice prompts section.
 An audio element will appear so you can listen to what you said. Under it, you have a cancel button in case you are not happy with the result. Next to it you also have the upload button, which will send the audio to the Speech to Text API.
 Once the API is done, an alert will appear telling.
 
-## Translation of orders from any language with Google Translation API
+## Translation of orders from any language with _Google Translation API_
 
 Once the audio has been converted to text, if it is not in English because they have spoken in another language, it is automatically translated using Google Translation API.
 
@@ -38,9 +38,9 @@ Once the audio has been converted to text, if it is not in English because they 
 
 The text in English is processed through the AI platform of Google Cloud to obtain the information about the order or the instruction that the operator wanted to give the robots with his voice.
 
-## Store orders in the Firebase Realtime Database
+## Store orders in the _Firebase Realtime Database_
 
-Orders are stored in the Firebase Realtime Database so that they can be consulted and retrieved at any time from any device.
+Orders are stored in the [Firebase](https://firebase.google.com/?hl=en) Realtime Database so that they can be consulted and retrieved at any time from any device.
 
 The following image shows the map of the warehouse, where each box is a shelf. The number to the left of each shelf represents the number of orders left uncollected by the robots on that shelf, and the number to the right of the dash is the total stock.
 
