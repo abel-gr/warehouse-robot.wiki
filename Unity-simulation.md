@@ -151,7 +151,7 @@ It has a recursive backtracking algorithm to calculate the optimal path between 
 
 ## Robot_rightSensor.cs
 
-Using box colliders established as triggers, it simulates a sensor capable of detecting objects in front of and to the right of the robot. When it detects or stops detecting a collision, it modifies the _rightSensorCollision_ variable of the _Robot.cs_ to which it is associated, being the _Robot.cs_ the script in charge of determining what to do when the collision occurs (more info about the process can be found in the [Robot.cs section](#Robotcs)).
+Using box colliders established as triggers, it simulates a proximity sensor capable of detecting objects in front of and to the right of the robot. When it detects or stops detecting a collision, it modifies the _rightSensorCollision_ variable of the _Robot.cs_ to which it is associated, being the _Robot.cs_ the script in charge of determining what to do when the collision occurs (more info about that process can be found in the [Robot.cs section](#Robotcs)).
 
 ## NodesRow.cs
 
