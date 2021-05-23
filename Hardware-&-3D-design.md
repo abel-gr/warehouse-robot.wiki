@@ -58,19 +58,24 @@ Here is a picture of every 3D model we used in the simulation:
 * Shoulder shell & Shoulder cap:
 <img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/shouldershell.png" alt="3dshouldershell" width="300"/>
 
-<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/shouldercap.png" alt="3dshouldercap" width="300"/>
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/5614aa6accd3009056686958167021b922c1d573/imgs/3d/shouldercap.png" alt="3dshouldercap" width="300"/>
 
-* Forearm & Elbow shell:
+* Elbow shell & Elbow cap:
+<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/elbowshell.png" alt="3delbowshell" width="300"/>
+
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/5614aa6accd3009056686958167021b922c1d573/imgs/3d/elbowcap.png" alt="3delbowcap" width="300"/>
+
+* Forearm & Upper arm:
 <img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/forearm.png" alt="3dforearm" width="300"/>
 
-<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/elbowshell.png" alt="3delbowshell" width="300"/>
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/upperarm.png" alt="3dupperarm" width="300"/>
 
-* Upper arm & Wirst shell:
-<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/upperarm.png" alt="3dupperarm" width="300"/>
+* Wirst shell & Wirst cap:
+<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/wirstshell.png" alt="3dwirstshell" width="300"/>
 
-<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/wirstshell.png" alt="3dwirstshell" width="300"/>
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/5614aa6accd3009056686958167021b922c1d573/imgs/3d/wristcap.png" alt="3dwirstcap" width="300"/>
 
-* Wirst cap & Shorter upper arm:
-<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/wirstcap.png" alt="3dwirstcap" width="300"/>
+* Shorter upper arm & activator base (same model as Base but in a smaller scale):
+<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/shorter_upperarm.png" alt="3dshorterupperarm" width="300"/>
 
-<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/shorter_upperarm.png" alt="3dshorterupperarm" width="300"/>
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/base.png" alt="3dBase" width="300"/>
