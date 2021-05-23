@@ -1,8 +1,8 @@
 This page describes the functionalities implemented in the Unity autonomous robot swarm simulation and a description of each of the implemented scripts.
 
-![UnitySimulation1](../raw/main/Simulation/Unity/screenshots/UnitySimulation1.png)
+![UnitySimulation1](../raw/master/Simulation/Unity/screenshots/UnitySimulation1.png)
 
-![UnitySimulation2](../raw/main/Simulation/Unity/screenshots/UnitySimulation2.png)
+![UnitySimulation2](../raw/master/Simulation/Unity/screenshots/UnitySimulation2.png)
 
 # Table of contents
 
@@ -35,7 +35,7 @@ The robots are assigned in a coordinated way to collect the different boxes from
 
 In addition, a script has been implemented that can be activated to carry out automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots. When the training mode is enabled, after a certain number of orders processed by the robots, the weights of the formula used to determine which robot is the most suitable for picking an order are modified in each iteration. It repeats the process numerous times and saves the optimal values that minimize the total order processing time in _PlayerPrefs_ so that they persist after execution and can be used again.
 
-![TrainingPlot](../raw/main/Simulation/Unity/screenshots/trainingPlot.png)
+![TrainingPlot](../raw/master/Simulation/Unity/screenshots/trainingPlot.png)
 
 If you want to add more robots to the swarm, all you have to do is to add the prefab of the robot that we have designed to the Unity scene all the times you want. All the scripts automatically detect in their start all the robots that are in the warehouse so there is no need to modify any line of code when adding new robots.
 
@@ -109,13 +109,13 @@ As we said, if the robot reaches its maximum box capacity, if it is in the _Avai
 
 The robot is highly customizable and most of its variables can be modified directly from the Unity inspector, including its speed of movement, its speed of rotation and its maximum load capacity among others. If you want to add more robots to the swarm, all you have to do is to add the prefab of the robot that we have designed to the Unity scene all the times you want. All the scripts automatically detect in their start all the robots that are in the warehouse so there is no need to modify any line of code when adding new robots.
 
-![Robot.cs](../raw/main/Simulation/Unity/screenshots/robot%20script.png)
+![Robot.cs](../raw/master/Simulation/Unity/screenshots/robot%20script.png)
 
 ## Warehouse.cs
 
 It has two lists: One of all the robots that are in the scene, and the other containing all the nodes in the warehouse. This script is responsible for initializing all nodes and robots, as well as ensuring that all robots are ready after going to their nearest node to start collecting orders for the first time. With the method _setRobotRoute_ this script can assign routes to the robots, from any node to any other, or specifying that it wants the route to start from the closest node where the robot is.
 
-![Warehouse.cs](../raw/main/Simulation/Unity/screenshots/Warehouse_script.png)
+![Warehouse.cs](../raw/master/Simulation/Unity/screenshots/Warehouse_script.png)
 
 ## Warehouse_orders.cs
 
@@ -135,7 +135,7 @@ It has variables with information about the products that the shelf contains, as
 
 Each shelf script has two _Warehouse_node.cs_ scripts associated to it, of the nodes that are at the left and the right of that shelf, allowing the robots to know the node coordinates of the shelf where is the box that must be picked up.
 
-![Warehouse_shelf.cs](../raw/main/Simulation/Unity/screenshots/Warehouse_shelf_script.png)
+![Warehouse_shelf.cs](../raw/master/Simulation/Unity/screenshots/Warehouse_shelf_script.png)
 
 If you want to add orders from a database or an external system, it is as simple as modifying only the _products_to_pick_ variable of the shelves that you want to have pending orders. It is not necessary to modify anything else, since the _Warehouse_Orders.cs_ script will detect the change in that variable in all the _Warehouse_shelf.cs_ scripts and it will be in charge of controlling the swarm of robots, assigning the task to the optimal robot automatically without the need to change anything, making the ordering system very adaptable to other technologies.
 
@@ -149,13 +149,13 @@ In this way, the edges are not really saved anywhere, but our algorithm knows qu
 
 Furthermore, node variables, their directions, and their edge connections can be quickly changed from the Unity inspector. We have done it this way to allow the warehouse structure to be modified really quickly. It is highly scalable since if you want to add new nodes it is only necessary to add the corresponding prefab that we have created to the scene and set only 4 variables from the Unity inspector. The robots will be able to circulate through them without a problem and with the desired circulation restrictions without the need to modify any single line of code thanks to the scalable design that we have made of all our scripts. The _nodeID_ does not need to be modified and is generated automatically when starting the simulation.
 
-![Warehouse_node.cs](../raw/main/Simulation/Unity/screenshots/Warehouse_node_script.png)
+![Warehouse_node.cs](../raw/master/Simulation/Unity/screenshots/Warehouse_node_script.png)
 
 ## OptimalRoute.cs
 
 It has a recursive backtracking algorithm to calculate the optimal path between two warehouse nodes. It has various conditions to prune branches so it runs fast.
 
-![OptimalRoute.cs](../raw/main/Simulation/Unity/screenshots/optimal%20route%20script.png)
+![OptimalRoute.cs](../raw/master/Simulation/Unity/screenshots/optimal%20route%20script.png)
 
 ## Robot_rightSensor.cs
 
@@ -169,13 +169,13 @@ It contains a _RowID_ variable that is checked by the _Warehouse_node.cs_ object
 
 It is a highly scalable script that contains information about each of the robotic arm's joints. It contains procedures for its kinematics. The arm script is designed in such a way that you can add all the new joints that you want from the Unity Inspector's game object settings without having to modify any line of code of this script. You can also easily configure its axis of rotation, its rotation speed and its minimum and maximum allowed angles from the Unity Inspector.
 
-![Robot_arm.cs](../raw/main/Simulation/Unity/screenshots/robot%20arm%20script.png)
+![Robot_arm.cs](../raw/master/Simulation/Unity/screenshots/robot%20arm%20script.png)
 
 ## Warehouse_training.cs
 
 When the training mode is enabled, after a certain number of orders are processed by the robots, this script automatically modifies the weights of the formula used to determine which robot is the most suitable for picking an order. In each iteration, the weights are modified with the inverse of the time it took for all the robots to process a certain number of orders specified in the _ordersPerIteration_ variable. It repeats the process numerous times and saves the optimal values that minimize the total order processing time. That optimal weights are saved in _PlayerPrefs_ so that they persist after execution and can be used again.
 
-![TrainingPlot](../raw/main/Simulation/Unity/screenshots/trainingPlot.png)
+![TrainingPlot](../raw/master/Simulation/Unity/screenshots/trainingPlot.png)
 
 ## CameraControl.cs
 
@@ -205,6 +205,6 @@ It simulates the movement of the servo-motors and the wheels of each robot to wh
 
 The associated _Robot.cs_ controls the _Robot_wheels.cs stop_ variable to lock the wheels in all the states in which they should not move. For example, in the _PickingUp_, _RampGoingDown_, _Unloading_, and _RampGoingUp_ states, the rotation of the robot and wheels is automatically locked.
 
-![Robot_wheels.cs](../raw/main/Simulation/Unity/screenshots/robot_wheels_script.png)
+![Robot_wheels.cs](../raw/master/Simulation/Unity/screenshots/robot_wheels_script.png)
 
 ###### _[BACK HOME](https://github.com/abel-gr/warehouse-robot/wiki)_
