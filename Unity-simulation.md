@@ -47,6 +47,8 @@ The warehouse is mapped as an undirected graph. To make the warehouse instantly 
 
 In addition, these 4 variables can be changed quickly from the Unity Inspector of the Node's GameObject in case you want to modify the mapping of the warehouse. You can also add new nodes without having to specify the edges one by one. You just have to modify the four variables that we indicated. In this way, the warehouse and its node mapping are scalable almost instantly and very comfortably, and the robots will be able to circulate through the new nodes without a problem. The script that calculates the optimal routes between nodes will take into account the new nodes, their edge connections, and their driving directions. And all this without the need to modify a single line of code by the user, thanks to the scalable design that we have made of all our scripts.
 
+![Sensor1](../raw/master/Simulation/Unity/screenshots/gifs/sensor1.gif)
+
 ## Autonomous robots
 
 All robots have scripts for calculating optimal routes between the different nodes and they can follow the optimal route made up of different nodes to go from any point of the warehouse to any other. In case the robot is not in any node because it was outside the warehouse (for example if the robot is charging its battery and it is outside), the robot detects that it is not in any node and automatically finds the location of the closest node and goes towards it.
@@ -57,7 +59,7 @@ Each robot is implemented to be able to work independently and alone in case the
 
 Proximity sensors have been simulated through triggers and box colliders that allow robots to stop when they detect that they have a robot in front of them. In addition, they also stop giving priority to the robots that they detect on their right. Head-on collisions cannot occur because all nodes have a single direction of driving.
 
-![Sensor](../raw/master/Simulation/Unity/screenshots/gifs/sensor1.gif)
+![Sensor2](../raw/master/Simulation/Unity/screenshots/gifs/sensor2.gif)
 
 The robot also obtains the angle between its direction and the vector of the location it wants to go and automatically rotates the necessary degrees to always head straight to the target location.
 
