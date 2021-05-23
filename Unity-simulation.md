@@ -77,7 +77,9 @@ When the robots detect that they have reached their maximum box load capacity, i
 
 ## Robot.cs
 
-Contains all the procedures that control the basic behavior of the robot. With only this script the robot is able to work by itself. It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path. Before going to each node, the robot detects its rotation in relation to its target, rotates appropriately, and to go always forward to the target. We allow the robots to know their own position in the Unity simulation because in the Hardware design we added a GPS sensor to them.
+Contains all the procedures that control the basic behavior of the robot. With only this script the robot is able to work by itself. It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path.
+
+Before going to each node, the robot obtains the angle between its direction and the vector of the location it wants to go and automatically rotates the necessary degrees to always head straight to the target location and to go always forward to the target. We allow the robots to know their own position in the Unity simulation because in the Hardware design we added a GPS sensor to them.
 
 Variable _containerCapacity_ is the total number of boxes that a robot can store in its container and variable _containerFilled_ is the number of boxes that are in the robot container.
 
