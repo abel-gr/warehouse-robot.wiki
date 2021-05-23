@@ -57,6 +57,8 @@ The robot also obtains the angle between its direction and the vector of the loc
 
 For more realism, servomotors and wheels have also been simulated to rotate depending on the same speed variable at which the robot moves, so that the faster the robot moves, the faster its wheels also rotate.
 
+Each robot has a state that allows the other scripts to know what they can and cannot do with them, as well as the robot itself blocks or allows certain actions in each state. For example, the robot arm is locked in all states except in the _PickingUp_ state. The robot can only receive new tasks in the _Available_ state. Also, in the _PickingUp_, _RampGoingDown_, _Unloading_, and _RampGoingUp_ states, the rotation of the robot and wheels is automatically locked. For more information on the robot states, its constraints and its transitions, you can refer to the [Robot.cs section](#Robotcs).
+
 ## Scalable robot arm script
 
 A fully scalable robotic arm control script has been designed so all the desired joints and axes can be easily added by quickly editing the game object settings from the Unity inspector. Allows you to configure each axis by adjusting its axes of rotation, its minimum and maximum angles, its rotation speed, and its associated Transform Object.
@@ -193,6 +195,8 @@ It is a simple script that allows controlling the effects of gravity and positio
 
 ## Robot_wheels.cs
 
-It stimulates the movement of the servo-motors and the wheels of each robot to which the script is associated. The speed of the wheels is passed as a parameter from the robot. In the case of being stationary, this script also stops the servos and wheels.
+It simulates the movement of the servo-motors and the wheels of each robot to which this script is associated. The speed of the wheels is passed as a parameter from the robot. In the case of being stationary, this script also stops automatically the servos and wheels with the _stop_ variable indicated by the robot. 
+
+The associated _Robot.cs_ controls the _Robot_wheels.cs stop_ variable to lock the wheels in all the states in which they should not move. For example, in the _PickingUp_, _RampGoingDown_, _Unloading_, and _RampGoingUp_ states, the rotation of the robot and wheels is automatically locked.
 
 ![Robot_wheels.cs](../raw/main/Simulation/Unity/screenshots/robot_wheels_script.png)
