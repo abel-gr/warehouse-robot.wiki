@@ -50,7 +50,7 @@ The website offers a visual representation of the warehouse stock. As mentioned 
 
 To make possible many of the functionalities of the website, we have used some of the APIs offered by Google Cloud. Between them:
 * Firebase.
-* Cloud Functions API.
+* Cloud Functions.
 * Speech to Text.
 * Vertex AI.
 
