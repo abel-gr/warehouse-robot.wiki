@@ -11,7 +11,11 @@ The following diagram summarizes the modules of the warehouse website in a graph
 
 ![Scheme](../raw/main/website/screenshots/cloud%20scheme.png)
 
-## Create voice commands with the speech-to-text API
+## Cloud Functions
+
+![CloudFunctions](../raw/main/website/screenshots/cloud_functions.png)
+
+## Create voice commands with the _Speech-to-Text API_
 
 Orders for robots can be created with the voice using the record button. Audio is converted to text using Google's Speech to text API.
 
@@ -23,7 +27,7 @@ The operator can select the language in which he is speaking from a drop-down li
 
 Once the audio has been converted to text, if it is not in English because they have spoken in another language, it is automatically translated using Google Translation API.
 
-## Text processing with AI platform
+## Text processing with _Vertex AI_
 
 The text in English is processed through the AI platform of Google Cloud to obtain the information about the order or the instruction that the operator wanted to give the robots with his voice.
 
