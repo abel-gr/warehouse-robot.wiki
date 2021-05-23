@@ -44,7 +44,7 @@ To make possible some of the functionalities of this website, several Google Clo
 
 The website offers a visual representation of the warehouse stock. As mentioned above, it also allows operators to create orders either manually with buttons and text dialogues or with their own voice.
 
-![Website](../raw/main/website/screenshots/web_general.png)
+![Website](../raw/master/website/screenshots/web_general.png)
 
 > ## Google APIs
 
@@ -56,7 +56,7 @@ To make possible many of the functionalities of the website, we have used some o
 
 The following diagram summarizes the modules of the warehouse website graphically:
 
-![WebScheme](../raw/main/website/screenshots/cloud%20scheme.png)
+![WebScheme](../raw/master/website/screenshots/cloud%20scheme.png)
 
 # Hardware & 3D design [📖](https://github.com/abel-gr/warehouse-robot/wiki/Hardware-&-3D-design "Hardware & 3D design Wiki")
 
