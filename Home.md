@@ -33,7 +33,7 @@ The Unity simulation consists of multiple robots that work collaboratively to co
 
 <img src="https://github.com/abel-gr/warehouse-robot/blob/09cc06671cb7361b14a4d378ac390e9d0c55fa1a/Simulation/Unity/screenshots/gifs/over.gif" alt="UnitySimulation1" width="600"/>
 
-## Coordinated robot swarm
+> ## Coordinated robot swarm
 
 The robots are assigned in a coordinated way to collect the different boxes from the warehouse with strategies that minimize the distances that each robot must collect. A formula numerically determines which robot is the most suitable among those available to be assigned to pick up a box.
 
@@ -45,7 +45,7 @@ In addition, a script has been implemented that can be activated to carry out au
 
 If you want to add more robots to the swarm, all you have to do is to add the prefab of the robot that we have designed to the Unity scene all the times you want. All the scripts automatically detect in their start all the robots that are in the warehouse so there is no need to modify any line of code when adding new robots thanks to the scalable design we have made of our scripts.
 
-## Nodes with a single direction of circulation
+> ## Nodes with a single direction of circulation
 
 The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information of the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which each node belongs and is connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way, the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about these four variables in the [wiki section of the Warehouse_node.cs script](Unity-simulation#Warehouse_nodecs).
 
@@ -57,7 +57,7 @@ In addition, these 4 variables can be changed quickly from the Unity Inspector o
 
 <img src="https://github.com/abel-gr/warehouse-robot/blob/09cc06671cb7361b14a4d378ac390e9d0c55fa1a/Simulation/Unity/screenshots/gifs/sensor1.gif" alt="Sensor1" width="600"/>
 
-## Autonomous robots
+> ## Autonomous robots
 
 All robots have scripts for calculating optimal routes between the different nodes and they can follow the optimal route made up of different nodes to go from any point of the warehouse to any other. In case the robot is not in any node because it was outside the warehouse (for example if the robot is charging its battery and it is outside), the robot detects that it is not in any node and automatically finds the location of the closest node and goes towards it.
 
@@ -81,7 +81,7 @@ Each robot has a state that allows the other scripts to know what they can and c
 
 The robot is highly customizable and most of its variables can be modified directly from the Unity inspector, including its speed of movement, its speed of rotation, and its maximum load capacity among others.
 
-## Scalable robot arm script
+> ## Scalable robot arm script
 
 A fully scalable robotic arm control script has been designed so all the desired joints and axes can be easily added by quickly editing the game object settings from the Unity inspector. Allows you to configure each axis by adjusting its axes of rotation, its minimum and maximum angles, its rotation speed, and its associated Transform Object.
 
@@ -91,7 +91,7 @@ More information about the robotic arm and the actuator can be found on the [Rob
 
 <img src="https://github.com/abel-gr/warehouse-robot/blob/09cc06671cb7361b14a4d378ac390e9d0c55fa1a/Simulation/Unity/screenshots/gifs/arm.gif" alt="Arm" width="600"/>
 
-## Unloading ramp
+> ## Unloading ramp
 
 When the robots detect that they have reached their maximum box load capacity, if they are in the _Available_ state, they automatically change their state to _OnWayToDrop_ and go to the unloading zone. There, the robots unload the boxes smoothly with its rotatable ramp on a conveyor belt that takes them to a large container. You can read much more detailed information about this process and robot state changes in the [wiki section of the Robot.cs script](Unity-simulation#Robotcs).
 
