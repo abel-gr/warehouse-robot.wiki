@@ -3,7 +3,7 @@
 
 # Table of Contents
 
-<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/09cc06671cb7361b14a4d378ac390e9d0c55fa1a/imgs/wiki_home_gif.gif" alt="wikiHomePic" width="300"/>
+<img align="right" src="https://github.com/abel-gr/warehouse-robot/blob/920ffb5b9f62afbd38953e79fb508d21b77a29ac/imgs/wiki_home_gif.gif" alt="wikiHomePic" width="300"/>
 
    * [Abstract](#Abstract)
    * [Unity Simulation](#Unity-Simulation-)
