@@ -27,34 +27,9 @@ Each robot is formed by a base capable of moving thanks to a set of wheels. This
 
 In the following sections, we explain a summary of the different features of the robot, **but more information can be seen in the different pages of the repository wiki**.
 
-# Unity Simulation [📖](https://github.com/abel-gr/warehouse-robot/wiki/Unity-simulation "Unity Simulation Wiki")
+# Unity Simulation [📖 More info here](https://github.com/abel-gr/warehouse-robot/wiki/Unity-simulation)
 
 ![UnitySimulation1](../raw/master/Simulation/Unity/screenshots/gifs/over.gif)
-
-# Table of contents
-
-   * [Simulation features](#Simulation-features)
-      * [Coordinated robot swarm](#Coordinated-robot-swarm)
-      * [Nodes with a single direction of circulation](#Nodes-with-a-single-direction-of-circulation)
-      * [Autonomous robots](#Autonomous-robots)
-      * [Scalable robot arm script](#Scalable-robot-arm-script)
-   * [Scripts information](#Scripts-information)
-      * [Robot.cs](#Robotcs)
-      * [Warehouse.cs](#Warehousecs)
-      * [Warehouse_orders.cs](#Warehouse_orderscs)
-      * [Warehouse_shelf.cs](#Warehouse_shelfcs)
-      * [Warehouse_node.cs](#Warehouse_nodecs)
-      * [OptimalRoute.cs](#OptimalRoutecs)
-      * [Robot_rightSensor.cs](#Robot_rightSensorcs)
-      * [NodesRow.cs](#NodesRowcs)
-      * [Robot_arm.cs](#Robot_armcs)
-      * [Warehouse_training.cs](#Warehouse_trainingcs)
-      * [CameraControl.cs](#CameraControlcs)
-      * [Robot_actuator.cs](#Robot_actuatorcs)
-      * [Warehouse_box.cs](#Warehouse_boxcs)
-      * [Robot_wheels.cs](#Robot_wheelscs)
-
-# Simulation features
 
 ## Coordinated robot swarm
 
@@ -70,7 +45,7 @@ If you want to add more robots to the swarm, all you have to do is to add the pr
 
 ## Nodes with a single direction of circulation
 
-The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information of the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which each node belong and is connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way, the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about these four variables in the [Warehouse_node.cs script section](#Warehouse_nodecs) below this page.
+The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information of the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which each node belong and is connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way, the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about these four variables in the [wiki section of the Warehouse_node.cs script](../Unity-simulation/#Warehouse_nodecs) below this page.
 
 As a result of implementing this system, the generation of edges of the nodes is completely automated and scalable, and it also incorporates into the warehouse that the nodes have a single direction of circulation, avoiding possible head-on collisions between robots.
 
