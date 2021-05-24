@@ -69,7 +69,7 @@ The robot also obtains the angle between its direction and the vector of the loc
 
 ![Robot rotation](../raw/master/Simulation/Unity/screenshots/gifs/robotRotation.gif)
 
-For more realism, servomotors and wheels have also been simulated to rotate depending on the same speed variable at which the robot moves, so that the faster the robot moves, the faster its wheels also rotate. You can find extra information about the operation of the wheels and their safety lock conditions in the [section of the script Robot_wheels.cs](#Robot_wheelscs)
+For more realism, servomotors and wheels have also been simulated to rotate depending on the same speed variable at which the robot moves, so that the faster the robot moves, the faster its wheels also rotate. You can find extra information about the operation of the wheels and their safety lock conditions in the [section of the Robot_wheels.cs script](#Robot_wheelscs).
 
 ![Wheels](../raw/master/Simulation/Unity/screenshots/gifs/wheels.gif)
 
