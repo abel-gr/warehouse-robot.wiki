@@ -1,4 +1,4 @@
-# Warehouse Waiter
+# Warehouse Worker
 **_The multifunction warehouse robot._**
 
 # Table of Contents
