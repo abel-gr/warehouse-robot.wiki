@@ -29,7 +29,7 @@ In the following sections, we explain a summary of the different features of the
 
 # Unity Simulation [📖](https://github.com/abel-gr/warehouse-robot/wiki/Unity-simulation)
 
-The Unity simulation consists of multiple robots that work collaboratively to collect boxes from a warehouse and transport them to the unloading area. To efficiently collect the boxes, it have been implemented scripts that allow the robots to be controlled as a swarm to assign to each task the optimal robot depending on some metrics and a training system to modify the weights of the formula of assignment. In addition, each robot is completely autonomous and has functions for calculating and following optimal routes, detection and prevention of collisions and **many more functionalities that can be read in the [section of the wiki dedicated exclusively to Unity](Unity-simulation)**.
+The Unity simulation consists of multiple robots that work collaboratively to collect boxes from a warehouse and transport them to the unloading area. To efficiently collect the boxes, it have been implemented scripts that allow the robots to be controlled as a swarm to assign to each task the optimal robot depending on some metrics and a training system that modifies the weights of the formula of assignment to get the optimal results. In addition, each robot is completely autonomous and has functions for calculating and following optimal routes, detection and prevention of collisions and **many more functionalities that can be read in the [section of the wiki dedicated exclusively to Unity](Unity-simulation)**.
 
 ![UnitySimulation1](../raw/master/Simulation/Unity/screenshots/gifs/over.gif)
 
