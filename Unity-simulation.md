@@ -41,7 +41,9 @@ If you want to add more robots to the swarm, all you have to do is to add the pr
 
 ## Nodes with a single direction of circulation
 
-The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information from the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which they belong and are connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way, the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about these four variables in the [Warehouse_node.cs script section](#Warehouse_nodecs) below this page.
+The warehouse is mapped as an undirected graph. To make the warehouse instantly scalable without the need to make changes to existing systems, the information of the nodes is summarized in 4 simple variables: 2 integers and 2 booleans. The two integers symbolize the set of nodes to which each node belong and is connected, and the two booleans indicate whether the X and Z direction to be followed at that node is positive or negative. In this way, the edges are not really saved anywhere, but our algorithm knows quickly and efficiently which nodes are connected, and which directions those connections are allowed. There is more information about these four variables in the [Warehouse_node.cs script section](#Warehouse_nodecs) below this page.
+
+As a result of implementing this system, the generation of edges of the nodes is completely automated and scalable, and it also incorporates into the warehouse that the nodes have a single direction of circulation, avoiding possible head-on collisions between robots.
 
 ![SingleDirection](../raw/master/Simulation/Unity/screenshots/gifs/nodesDirection.gif)
 
