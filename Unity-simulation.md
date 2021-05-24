@@ -1,4 +1,4 @@
-This page describes the functionalities implemented in the Unity autonomous robot swarm simulation and a description of each of the implemented scripts.
+The Unity simulation consists of simulating multiple robots that work collaboratively to collect boxes from a warehouse and transport them to the unloading area. To efficiently collect the boxes, scripts have been implemented that allow the robots to be controlled as a swarm to assign them depending on which robot is the optimal one to complete each task. In addition, each robot is completely autonomous and has functions for calculating and following optimal routes, detection and prevention of collisions and many more functionalities that can be read below.
 
 ![UnitySimulation1](../raw/master/Simulation/Unity/screenshots/gifs/over.gif)
 
