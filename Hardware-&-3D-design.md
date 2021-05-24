@@ -86,6 +86,8 @@ And to finish, we also implemented [this](https://www.tinkercad.com/things/9iCPd
 
 This is a 3D model of how the robot would look in real life, with some added cosmetics for the presentation. You can find the .stl of this 3D model [HERE](https://github.com/abel-gr/warehouse-robot/blob/420971c8c7eb5fa64be177c9bf25b063906ed21b/3D%20Components/COMPLETE-WarehouseWorker.stl).
 
-<img align="center" src="https://github.com/abel-gr/warehouse-robot/blob/420971c8c7eb5fa64be177c9bf25b063906ed21b/imgs/WarehouseWorker.png" alt="Complete3D" width="800"/>
+<p align="center">
+  <img src="https://github.com/abel-gr/warehouse-robot/blob/420971c8c7eb5fa64be177c9bf25b063906ed21b/imgs/WarehouseWorker.png" alt="Complete3D" width="800"/>
+</p>
 
 ###### _[BACK HOME](https://github.com/abel-gr/warehouse-robot/wiki)_
