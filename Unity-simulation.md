@@ -37,7 +37,7 @@ In addition, a script has been implemented that can be activated to carry out au
 
 ![TrainingPlot](../raw/master/Simulation/Unity/screenshots/trainingPlot.png)
 
-If you want to add more robots to the swarm, all you have to do is to add the prefab of the robot that we have designed to the Unity scene all the times you want. All the scripts automatically detect in their start all the robots that are in the warehouse so there is no need to modify any line of code when adding new robots.
+If you want to add more robots to the swarm, all you have to do is to add the prefab of the robot that we have designed to the Unity scene all the times you want. All the scripts automatically detect in their start all the robots that are in the warehouse so there is no need to modify any line of code when adding new robots thanks to the scalable design we have made of our scripts.
 
 ## Nodes with a single direction of circulation
 
@@ -55,7 +55,7 @@ All robots have scripts for calculating optimal routes between the different nod
 
 ![Route](../raw/master/Simulation/Unity/screenshots/gifs/route.gif)
 
-Each robot is implemented to be able to work independently and alone in case the swarm did not exist. What the swarm script really does is, once it has determined which robot that it should assign to a task and location, it calls the robot script's own functions (more information about this process in the [Warehouse_orders.cs section](#Warehouse_orderscs) and the [Robot.cs section](#Robotcs)).
+Each robot is implemented to be able to work independently and alone in case the swarm did not exist. What the swarm script really does is, once it has determined which robot that it should assign to a task and location, it calls the robot script's own functions. When it assigns a robot to pick up an order, it changes the robot status to _OnWayToPick_ to ensure that it does not accept any other tasks until it is finished (more information about this process in the [Warehouse_orders.cs section](#Warehouse_orderscs) and the [Robot.cs section](#Robotcs)).
 
 Proximity sensors have been simulated through triggers and box colliders that allow robots to stop when they detect that they have a robot in front of them. In addition, they also stop giving priority to the robots that they detect on their right. Head-on collisions cannot occur because all nodes have a single direction of driving.
 
@@ -70,6 +70,8 @@ For more realism, servomotors and wheels have also been simulated to rotate depe
 ![Wheels](../raw/master/Simulation/Unity/screenshots/gifs/wheels.gif)
 
 Each robot has a state that allows the other scripts to know what they can and cannot do with them, as well as the robot itself blocks or allows certain actions in each state. For example, the robotic arm is locked in all states except in the _PickingUp_ state. The robot can only receive new tasks in the _Available_ state. Also, in the _PickingUp_, _RampGoingDown_, _Unloading_, and _RampGoingUp_ states, the rotation of the robot and wheels is automatically locked. For more information about the robot states, its safety restrictions, and its transitions, you can refer to the [Robot.cs section](#Robotcs).
+
+The robot is highly customizable and most of its variables can be modified directly from the Unity inspector, including its speed of movement, its speed of rotation, and its maximum load capacity among others.
 
 ## Scalable robot arm script
 
