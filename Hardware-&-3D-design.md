@@ -82,4 +82,6 @@ Here is a picture of every 3D model we used in the simulation:
 
 And to finish, we also implemented [this](https://www.tinkercad.com/things/9iCPdYKZhGD) design of a metal structure from Tinkercad, created by [Hernan Bueno](https://www.tinkercad.com/users/hhdFDOFKmAK-hernan-bueno) and published under the CC-BY-SA 3.0 license. We have modified it to be able to create the shelves of the warehouse.
 
+<script src="https://github.com/abel-gr/warehouse-robot/blob/39116f430e339ef4885978f736e788ed73f29f37/3D%20Components/COMPLETE-WarehouseWorker.stl"></script>
+
 ###### _[BACK HOME](https://github.com/abel-gr/warehouse-robot/wiki)_
