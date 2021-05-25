@@ -169,4 +169,9 @@ These are some of the parts that form the robot:
 # Video
 A short video showing all the functionalities of the project.
 
-TODO
+# Authors
+
+* Abel García
+* Javier de Dios
+* Arnau Mayoral
+* Núria Martínez
