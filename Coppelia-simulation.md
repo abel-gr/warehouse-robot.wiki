@@ -122,4 +122,12 @@ This method will take the package of the desired slot and drop it at the given c
 
 <img align="center" src="../raw/master/Simulation/Coppelia/screenshots/drop_pack.gif" alt="take_pack_gif" width="300"/>
 
+* go_to(coords):
+
+This method moves the robot forward until it reaches a specific coordinate. By combining this procedure with some turns, it is possible to reach any coordinate in the warehouse.
+
+* check():
+This method is called all around the other methods of Brain. His duty is to make sure that the orientation of the robot is the correct. It is necessary because the inertia of the arm can alterate the orientation of the robot, due to the fact that both rear wheels are freewheels. 
+
+
 ###### _[BACK HOME](https://github.com/abel-gr/warehouse-robot/wiki)_
