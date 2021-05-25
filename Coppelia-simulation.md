@@ -12,7 +12,14 @@ Now each cropped image is passed to a multi-layer perceptron that we have traine
 
 ## Inverse kinematics
 
-TODO
+The arm of our robot has 4 axes, the minimum to be able to comfortably make the movement of picking up a box with a suction cup from the upper part, which is the one with the best grip, and placing it in the basket.
+
+| Axis 	| \theta  	| d  	| a  	| \alpha 	|
+|------	|---------	|----	|----	|--------	|
+| 1    	| \theta1 	| l1 	| 0  	| 90º    	|
+| 2    	| \theta2 	| 0  	| l2 	| 0      	|
+| 3    	| \theta3 	| 0  	| l3 	| 0      	|
+| 4    	| \theta4 	| 0  	| 0  	| -90    	|
 
 ## Trajectory Following
 
