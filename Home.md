@@ -198,14 +198,14 @@ These are some of the parts that form the robot:
 # Video
 A short video showing all the functionalities of the project.
 
-
-
 [<img src="https://github.com/abel-gr/warehouse-robot/blob/4d478339cc9dc873d75d50f3ab291adb9941483b/imgs/YouTube.png" alt="YoutubeVideoLink" width="600"/>](https://www.youtube.com/watch?v=7cThuiDyyJ4)
+
+###### Click the image for the full video!
 
 
 # Authors
 
-* Abel García
-* Javier de Dios
-* Arnau Mayoral
-* Núria Martínez
+* [Javier de Dios](https://github.com/JavierdeDios)
+* [Abel García](https://github.com/abel-gr)
+* [Arnau Mayoral](https://github.com/maymac00)
+* [Núria Martínez](https://github.com/nuriamba)
