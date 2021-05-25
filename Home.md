@@ -99,7 +99,36 @@ When the robots detect that they have reached their maximum box load capacity, i
 
 # Coppelia Simulation [📖](https://github.com/abel-gr/warehouse-robot/wiki/Coppelia-simulation "Coppelia Simulation Wiki")
 
-TODO
+
+## Realistic Simulation
+
+CoppeliaSim is a realistic robotics simulator where you can develop robots from scratch. It also has a Python Api which you can use to bring intelligence to your robot. In our case we have combined Computer Vision and Robotics to create robot which is able to carry two packages at the same time, and identify them. Ideal for warehouses or factorys.
+
+### Precise kinematics
+
+<img src="../raw/master/Simulation/Coppelia/screenshots/take_pack.gif" alt="Ramp" width="600"/>
+
+
+The arm of our robot has 4 axes, the minimum to be able to comfortably make the movement of picking up a box with a suction cup from the upper part, which is the one with the best grip, and placing it in the basket.
+
+The Denavit-Hartenberg matrix of our arm is as follows:
+
+| Axis 	| &theta;  	| d  	| a  	| &alpha;	|
+|------	|---------	|----	|----	|--------	|
+| 1    	| &theta;<sub>1</sub>	| l1 	| 0  	| 90º   |
+| 2    	| &theta;<sub>2</sub>	| 0  	| l2 	| 0     |
+| 3    	| &theta;<sub>3</sub>	| 0  	| l3 	| 0     |
+| 4    	| &theta;<sub>4</sub>	| 0  	| l4  	|     	|
+
+As we have 4 angles and only 3 equations we cannot solve the system. So we must apply another method of inverse kinematics other than solving the system. We could use mechanical decoupling but in this case we prefer to use the geometric method.
+
+See [Geometric approach to inverse kinematics](https://www.researchgate.net/publication/228412878_Geometric_approach_to_inverse_kinematics_for_arm_manipulator) for more information about the geometrical model of a robotic arm.
+
+### Delivery Service
+
+The robot can deliver specific packages to specific places due to its GPS-guided moving system, and his basket.
+
+<img src="../raw/master/Simulation/Coppelia/screenshots/demo.gif" alt="Ramp" width="600"/>
 
 # Website & Google APIs [📖](https://github.com/abel-gr/warehouse-robot/wiki/Website-&-Google-APIS "Website & Google APIs Wiki")
 
