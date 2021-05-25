@@ -169,7 +169,7 @@ These are some of the parts that form the robot:
 # Video
 A short video showing all the functionalities of the project.
 
-<img align="center" src="https://github.com/abel-gr/warehouse-robot/blob/f84cdea0330eca513f154c1fbeb5b9ca540c5f93/imgs/YouTube.png" alt="YoutubeVideoLink" href="https://www.youtube.com/watch?v=7cThuiDyyJ4" width="800"/>
+[<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/wirstshell.png" alt="YoutubeVideoLink" width="800"/>](https://www.youtube.com/watch?v=7cThuiDyyJ4)
 
 # Authors
 
