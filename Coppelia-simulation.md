@@ -11,7 +11,10 @@ In this class we can find the following methods:
 
 * getImage():
 
-This method will retrieve the image from the vision sensor of the robot and store it on a Image class we created, which will have computer vision related algorithms. The instance of the Image object will be returned, so the brain class will be able to use it.
+This method will retrieve the image from the vision sensor of the robot and store it on a Image class we created, which will have computer vision related algorithms. The instance of the Image object will be returned, so the brain class will be able to use it. To boost recognizing performance we apply a segmentation algorithm to the raw image we get. As we can see in the first image, the input from the camera is not good enogh to try to recognize the number, the segmentation algorithm will take it and leave us with the second image. A much better image for recognizing.
+
+<img align="center" src="../raw/master/Simulation/Coppelia/pre-segment.jpg" alt="presegment" width="300"/>
+<img align="center" src="../raw/master/Simulation/Coppelia/post-segment.jpg" alt="postsegment" width="300"/>
 
 * getDistance():
 
