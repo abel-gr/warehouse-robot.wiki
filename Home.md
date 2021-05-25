@@ -39,7 +39,7 @@ The robots are assigned in a coordinated way to collect the different boxes from
 
 <img src="https://github.com/abel-gr/warehouse-robot/blob/09cc06671cb7361b14a4d378ac390e9d0c55fa1a/Simulation/Unity/screenshots/gifs/initial.gif" alt="Swarm" width="600"/>
 
-In addition, a script has been implemented that can be activated to carry out automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots. When the training mode is enabled, after a certain number of orders processed by the robots, the weights of the formula used to determine which robot is the most suitable for picking an order are modified in each iteration. It repeats the process numerous times and saves the optimal values that minimize the total order processing time in _PlayerPrefs_ so that they persist after execution and can be used again.
+In addition, a script has been implemented that can be activated to carry out automatic training to search the weights that minimize the total time of the collection of boxes from the warehouse between all the robots. When the training mode is enabled after a certain number of orders are processed by the robots, the weights of the formula used to determine which robot is the most suitable for picking an order are modified in each iteration. It repeats the process numerous times and saves the optimal values that minimize the total order processing time in _PlayerPrefs_ so that they persist after execution and can be used again.
 
 ![TrainingPlot](../raw/master/Simulation/Unity/screenshots/trainingPlot.png)
 
@@ -103,7 +103,7 @@ TODO
 
 # Website & Google APIs [📖](https://github.com/abel-gr/warehouse-robot/wiki/Website-&-Google-APIS "Website & Google APIs Wiki")
 
-A web page has also been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create the orders for the robots.
+A web page has also been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create orders for the robots.
 To make possible some of the functionalities of this website, several Google Cloud APIs have been used.
 
 ## Website
@@ -169,7 +169,7 @@ These are some of the parts that form the robot:
 # Video
 A short video showing all the functionalities of the project.
 
-<img align="center" src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/YouTube.png" alt="YoutubeVideoLink" width="800"/>
+<img align="center" src="https://github.com/abel-gr/warehouse-robot/blob/f84cdea0330eca513f154c1fbeb5b9ca540c5f93/imgs/YouTube.png" alt="YoutubeVideoLink" width="800"/>
 
 # Authors
 
