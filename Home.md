@@ -134,7 +134,7 @@ The robot can deliver specific packages to specific places due to its GPS-guided
 
 We have coded a very esay to use library where a complex order for a robot is coded with just 8 lines. 
 
-<img src="../raw/master/Simulation/Coppelia/screenshots/demo.JPG" alt="demojpg" width="600"/>
+<img src="../raw/master/Simulation/Coppelia/screenshots/demo_code.JPG" alt="demojpg" width="600"/>
 
 With this code we are telling our robot to do this specific order {TAKE 5241730 & 0530260 DELIVER TO DROP_ZONE_A, DROP_ZONE_B} as we can see, this means the robot has to take the packages with the id code 5241730 and 0530260, and deliver them to a specific drop zone.
 
