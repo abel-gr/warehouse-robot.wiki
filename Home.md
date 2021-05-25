@@ -172,7 +172,7 @@ A short video showing all the functionalities of the project.
 
 
 <p align="center">
-  [<img src="https://github.com/abel-gr/warehouse-robot/blob/04acbda1ea0180f17e8066a65f9a8585afba3a3b/imgs/3d/wirstshell.png" alt="YoutubeVideoLink" width="800"/>](https://www.youtube.com/watch?v=7cThuiDyyJ4)
+  [<img src="https://github.com/abel-gr/warehouse-robot/blob/4d478339cc9dc873d75d50f3ab291adb9941483b/imgs/YouTube.png" alt="YoutubeVideoLink" width="600"/>](https://www.youtube.com/watch?v=7cThuiDyyJ4)
 </p>
 
 # Authors
