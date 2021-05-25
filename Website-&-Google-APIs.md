@@ -30,13 +30,9 @@ Orders for robots can be created with the voice using the voice prompts section.
 An audio element will appear so you can listen to what you said. Under it, you have a cancel button in case you are not happy with the result. Next to it you also have the upload button, which will send the audio to the Speech to Text API.
 Once the API is done, an alert will appear telling.
 
-## Translation of orders from any language with _Google Translation API_
-
-Once the audio has been converted to text, if it is not in English because they have spoken in another language, it is automatically translated using Google Translation API.
-
 ## Text processing with _Vertex AI_
 
-The text in English is processed through the AI platform of Google Cloud to obtain the information about the order or the instruction that the operator wanted to give the robots with his voice.
+The text is processed through the AI platform of Google Cloud to obtain the information about the order or the instruction that the operator wanted to give the robots with his voice.
 
 ## Store orders in the _Firebase Realtime Database_
 
