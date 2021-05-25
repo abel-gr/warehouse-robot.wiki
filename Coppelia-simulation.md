@@ -101,7 +101,7 @@ The constructor of this class will connect the class to the Coppelia Enviroment,
 
 This method will move the arm using "move_to" to the position of the box, but a bit higher, in order to have a good angle for a photo.
 
-<img align="right" src="../raw/master/Simulation/Coppelia/screenshots/software_architecture.jpeg" alt="take_photo_gif" width="300"/>
+<img align="right" src="../raw/master/Simulation/Coppelia/screenshots/take_photo.gif" alt="take_photo_gif" width="300"/>
 
 
 ###### _[BACK HOME](https://github.com/abel-gr/warehouse-robot/wiki)_
