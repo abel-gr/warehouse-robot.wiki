@@ -130,6 +130,11 @@ The robot can deliver specific packages to specific places due to its GPS-guided
 
 <img src="../raw/master/Simulation/Coppelia/screenshots/demo.gif" alt="Ramp" width="600"/>
 
+### Ready to use library
+
+We have coded a very esay to use library where an order for a robot is coded with just 3 lines. 
+Demo code: 
+
 # Website & Google APIs [📖](https://github.com/abel-gr/warehouse-robot/wiki/Website-&-Google-APIS "Website & Google APIs Wiki")
 
 A web page has also been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create orders for the robots.
