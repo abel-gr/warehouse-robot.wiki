@@ -200,9 +200,8 @@ A short video showing all the functionalities of the project.
 
 
 
-<p align="center">
-  [<img src="https://github.com/abel-gr/warehouse-robot/blob/4d478339cc9dc873d75d50f3ab291adb9941483b/imgs/YouTube.png" alt="YoutubeVideoLink" width="600"/>](https://www.youtube.com/watch?v=7cThuiDyyJ4)
-</p>
+[<img src="https://github.com/abel-gr/warehouse-robot/blob/4d478339cc9dc873d75d50f3ab291adb9941483b/imgs/YouTube.png" alt="YoutubeVideoLink" width="600"/>](https://www.youtube.com/watch?v=7cThuiDyyJ4)
+
 
 # Authors
 
