@@ -97,6 +97,8 @@ When the robots detect that they have reached their maximum box load capacity, i
 
 # Scripts information
 
+![Software_Architecture](../raw/master/Simulation/Unity/screenshots/software_architecture_unity.png)
+
 ## Robot.cs
 
 Contains all the procedures that control the basic behavior of the robot. With only this script the robot is able to work by itself. It contains the functions that allow the robot to move to the location of a certain node, as well as to follow a certain node path.
