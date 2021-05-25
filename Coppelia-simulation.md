@@ -84,10 +84,10 @@ The Denavit-Hartenberg matrix of our arm is as follows:
 
 | Axis 	| &theta;  	| d  	| a  	| &alpha;	|
 |------	|---------	|----	|----	|--------	|
-| 1    	| &theta;<sub>1</sub>	| l1 	| 0  	| 90º    	|
-| 2    	| &theta;<sub>2</sub>	| 0  	| l2 	| 0      	|
-| 3    	| &theta;<sub>3</sub>	| 0  	| l3 	| 0      	|
-| 4    	| &theta;<sub>4</sub>	| 0  	| 0  	| -90    	|
+| 1    	| &theta;<sub>1</sub>	| l1 	| 0  	| 90º   |
+| 2    	| &theta;<sub>2</sub>	| 0  	| l2 	| 0     |
+| 3    	| &theta;<sub>3</sub>	| 0  	| l3 	| 0     |
+| 4    	| &theta;<sub>4</sub>	| 0  	| l4  	|     	|
 
 As we have 4 angles and only 3 equations we cannot solve the system. So we must apply another method of inverse kinematics other than solving the system. We could use mechanical decoupling but in this case we prefer to use the geometric method.
 
@@ -103,9 +103,12 @@ This method will move the arm using "move_to" to the position of the box, but a 
 
 <img align="center" src="../raw/master/Simulation/Coppelia/screenshots/take_photo.gif" alt="take_photo_gif" width="300"/>
 
+
+
 * take_package(coords, slot):
 
 Similar with take_photo but this time the arm is moven to the top of the box, and the setEffector(1) is called. We grab the box and move it to the desired slot. Slots are the two position in the basket where we can move the box. Slot 1 is the position at the left and slot 2 is the one at the right. Once the arm is in the slot, the effector is shut down so the box falls into the basket at the correct position.
+
 
 <img align="center" src="../raw/master/Simulation/Coppelia/screenshots/take_pack.gif" alt="take_pack_gif" width="300"/>
 
