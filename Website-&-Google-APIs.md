@@ -34,6 +34,18 @@ Once the API is done, an alert will appear telling.
 
 The text is processed through the Vertex AI platform of Google Cloud to obtain the information about the order or the instruction that the operator wanted to give the robots with his voice.
 
+![Dataset](../raw/master/website/screenshots/dataset.png)
+
+![Dicc](../raw/master/website/screenshots/dicc.png)
+
+![Tripl](../raw/master/website/screenshots/tripl.png)
+
+![Tripl](../raw/master/website/screenshots/tripl_cod.png)
+
+![Cod](../raw/master/website/screenshots/cod.png)
+
+![Result](../raw/master/website/screenshots/result.png)
+
 ![Vertex AI](../raw/master/website/screenshots/model_pred.png)
 
 ## Store orders in the _Firebase Realtime Database_
