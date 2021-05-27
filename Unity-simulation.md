@@ -12,6 +12,7 @@ The Unity simulation consists of multiple robots that work collaboratively to co
       * [Autonomous robots](#Autonomous-robots)
       * [Scalable robot arm script](#Scalable-robot-arm-script)
    * [Scripts information](#Scripts-information)
+      * [Software Architecture](#SoftwareArchitecture)
       * [Robot.cs](#Robotcs)
       * [Warehouse.cs](#Warehousecs)
       * [Warehouse_orders.cs](#Warehouse_orderscs)
@@ -96,6 +97,8 @@ When the robots detect that they have reached their maximum box load capacity, i
 ***
 
 # Scripts information
+
+## Software Architecture
 
 ![Software_Architecture](../raw/master/Simulation/Unity/screenshots/software_architecture_unity.png)
 
