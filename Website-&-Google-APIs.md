@@ -32,7 +32,9 @@ Once the API is done, an alert will appear telling.
 
 ## Text processing with _Vertex AI_
 
-The text is processed through the AI platform of Google Cloud to obtain the information about the order or the instruction that the operator wanted to give the robots with his voice.
+The text is processed through the Vertex AI platform of Google Cloud to obtain the information about the order or the instruction that the operator wanted to give the robots with his voice.
+
+![Vertex AI](../raw/master/website/screenshots/model_pred.png)
 
 ## Store orders in the _Firebase Realtime Database_
 
