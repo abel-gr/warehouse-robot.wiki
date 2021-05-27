@@ -1,5 +1,6 @@
-A website has been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create orders for the robots.
-To make possible some of the functionalities of this website, several Google Cloud APIs have been used. To publish the web we have used the Firebase Hosting service.
+A website has been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create orders for the robots manually or with your own voice.
+
+To make possible some of the functionalities of this website, several _Google Cloud APIs_ have been used. To publish the web we have used the _Firebase Hosting_ service.
 
 🌍 [_The WarehouseWorker Control Web_](https://warehousewaiter.web.app)
 
