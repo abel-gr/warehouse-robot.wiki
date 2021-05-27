@@ -12,7 +12,7 @@ The Unity simulation consists of multiple robots that work collaboratively to co
       * [Autonomous robots](#Autonomous-robots)
       * [Scalable robot arm script](#Scalable-robot-arm-script)
    * [Scripts information](#Scripts-information)
-      * [Software Architecture](#SoftwareArchitecture)
+      * [Software Architecture](#Software-Architecture)
       * [Robot.cs](#Robotcs)
       * [Warehouse.cs](#Warehousecs)
       * [Warehouse_orders.cs](#Warehouse_orderscs)
