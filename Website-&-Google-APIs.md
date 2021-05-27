@@ -35,15 +35,31 @@ Once the API is done, an alert will appear telling.
 
 The text is processed through the Vertex AI platform of Google Cloud to obtain the information about the order or the instruction that the operator wanted to give the robots with his voice.
 
+First we have generated six different phrases that can be similar to commands that operators can ask robots.
+
 ![Dataset](../raw/master/website/screenshots/dataset.png)
 
-![Dicc](../raw/master/website/screenshots/dicc.png)
+The text that the operators order must always contain the identifier of the shelf and the product quantity of the package to be picked up, without being relevant which one is mentioned first. And from this command we want the two output values ​​to be predicted by means of meachine learning, that is, the two values ​​necessary to collect the package (shelf ID and product quantity).
+
+In order to predict whether the value in the phrase is referring to the shelf identifier or the product quantity, we have processed the six phrases separately. First of all we have replaced the words “NUM1” and “NUM2” by “NUM”, and then we have generated triplets of consecutive words from each phrase, in order to take into account the order of the words due to the great importance that this has. As the only thing that interests us is to predict if the number that these three words contain refers to the shelf identifier or the product quantity, we eliminate all triples that do not contain the word “NUM” and therefore that do not contain a numerical value in the original phrases.
+In the following image we can see the triples resulting from the first sentence of the operator once the triples that do not contain any value and therefore do not contain the word "NUM" have been eliminated.
 
 ![Tripl](../raw/master/website/screenshots/tripl.png)
 
+So that the prediction algorithm can more easily predict, we have coded each of the words using the following dictionary.
+
+![Dicc](../raw/master/website/screenshots/dicc.png)
+
+Then we can see the result that we have left after having generated the triples in the first sentence, the subsequent elimination of the irrelevant triples and finally the encoding of each of the words.
+
 ![Tripl](../raw/master/website/screenshots/tripl_cod.png)
 
+The objective of all this process is to be able to create the following dataset where we see that we have separated the triplets into three different columns. These three columns will be our variable "x" and instead for the independent variable "y" we only have a single column which will have the value 0 if the number it refers to is the product quantity or it will have the value 1 if it refers to the shelf identifier.
+
 ![Cod](../raw/master/website/screenshots/cod.png)
+
+This dataset that we have generated helps us to train the model. The supervised learning algorithm that we have used is the Decision Tree because it is used in classification problems and it is very useful when there are risks, costs, benefits and multiple options, as is our case.
+Therefore, from here on we already have a trained model and to test it we have created six new phrases. We have subjected these six phrases to the same process as the operator phrases at the beginning, that is, we have created the triples of each of the words, we have eliminated the irrelevant ones, we have encoded these words and we have made a prediction of the decision tree. This prediction allows us to know if the triplet contains the value of the shelf identifier or, on the contrary, the product quantity. Both the six sentences created for testing and the result of these six sentences can be seen in the last image below.
 
 ![Result](../raw/master/website/screenshots/result.png)
 
