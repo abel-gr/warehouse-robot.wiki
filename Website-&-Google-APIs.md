@@ -1,4 +1,4 @@
-A website has been created for this project in order to manage the stock of the warehouse where the swarm operates. Apart from this, you can also create orders for the robots manually or with your own voice.
+A website has been created for this project in order to manage the stock of the warehouse where the swarm operates. You can also create orders for the robots with your own voice or with a web interface that we have designed.
 
 To make possible some of the functionalities of this website, several _Google Cloud APIs_ have been used. To publish the web we have used the _Firebase Hosting_ service.
 
@@ -53,11 +53,13 @@ The text is processed through the Vertex AI platform of Google Cloud to obtain t
 
 Orders are stored in the [Firebase](https://firebase.google.com/?hl=en) Realtime Database so that they can be consulted and retrieved at any time from any device.
 
-The following image shows the map of the warehouse, where each box is a shelf. The number to the left of each shelf represents the number of orders left uncollected by the robots on that shelf, and the number to the right of the dash is the total stock.
+The following image shows the map of the warehouse, where each square is a shelf. The number of the left of each shelf represents the number of orders left uncollected by the robots on that shelf, and the number of the right of the square is the total stock of that shelf.
 
 ![Map](../raw/master/website/screenshots/map.png)
 
-And here we can see a legend with the meaning of each color on the warehouse shelves:
+We have made the map design automatically generated from variables that indicate the number of shelves per section and shelves per row to make the system scalable.
+
+Each color has a meaning related to the pending orders and the stock of each shelf. Here we can see a legend with the meaning of each color shelf:
 
 ![Legend](../raw/master/website/screenshots/legend.png)
 
