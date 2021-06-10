@@ -58,10 +58,13 @@ The objective of all this process is to be able to create the following dataset 
 
 ![Cod](../raw/master/website/screenshots/cod.png)
 
-This dataset that we have generated helps us to train the model. The supervised learning algorithm that we have used is the Decision Tree because it is used in classification problems and it is very useful when there are risks, costs, benefits and multiple options, as is our case.
+This dataset that we have generated helps us to train the model. The supervised learning algorithm that we have used is the Decision Tree because it is a simple but powerful algorithm when partitioning data.
+
 Therefore, from here on we already have a trained model and to test it we have created six new phrases. We have subjected these six phrases to the same process as the operator phrases at the beginning, that is, we have created the triples of each of the words, we have eliminated the irrelevant ones, we have encoded these words and we have made a prediction of the decision tree. This prediction allows us to know if the triplet contains the value of the shelf identifier or, on the contrary, the product quantity. Both the six sentences created for testing and the result of these six sentences can be seen in the last image below.
 
 ![Result](../raw/master/website/screenshots/result.png)
+
+Having used this model and a Decision Tree has given voice instructions some flexibility in the phrases and words used by the human worker to create orders to the robots.
 
 ![Vertex AI](../raw/master/website/screenshots/model_pred.png)
 
